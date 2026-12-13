@@ -8,3 +8,8 @@ export const supabase = isConfigured ? createClient(url!, key!, {
   auth: { persistSession: false, autoRefreshToken: false },
   realtime: { params: { eventsPerSecond: 5 } }
 }) : null;
+
+/** Compte du payeur (pass QSPICY) : client séparé, pour que le jeu reste anonyme pour tout le monde. */
+export const compte = isConfigured ? createClient(url!, key!, {
+  auth: { persistSession: true, autoRefreshToken: true, storageKey: "qspicy-compte", detectSessionInUrl: false }
+}) : null;

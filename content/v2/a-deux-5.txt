@@ -1,0 +1,60 @@
+# Palier 5 · Extrême (18+). Réservé aux deux joueurs qui l'ont choisi en secret.
+5|L|V||Le fantasme le plus fou|Quel est ton fantasme le plus fou, celui que tu n'as jamais avoué à personne ? Dis-le à {partenaire}, sans détour.|
+5|L|C||Ce qui te fait perdre le contrôle|Ce qui te ferait perdre tout contrôle :|Être attaché·e et attendre;Des mots crus à l'oreille;Être regardé·e longuement;Qu'on me prenne par surprise
+5|L|F||Les mots crus|Tu oses écrire à {partenaire} trois mots crus qui décrivent exactement ce que tu as envie de vivre avec {lui} ?|
+5|L|D||Le fantasme partagé|Quel fantasme de {partenaire} serais-tu {prêt|prête|prêt·e} à réaliser ? Devine lequel des tiens {il_elle} réaliserait.|
+5|L|V||Ton plus grand désir|Décris à {partenaire}, sans censure, la nuit dont tu rêves avec {lui}, du premier regard au dernier soupir.|
+5|L|R||Le scénario sans limites|Le premier écrit un fantasme sans aucune limite. Le second ajoute ce qui manque pour le rendre encore plus fou.|
+5|L|C||L'interdit qui t'attire|L'interdit qui t'attire le plus :|Le risque d'être vu·e·s;Le pouvoir total sur l'autre;Me soumettre complètement;Un jeu de rôle sans règles
+5|L|F||La lettre brûlante|Tu oses écrire à {partenaire} une lettre de trois phrases qui ne pourrait jamais être lue par quelqu'un d'autre ?|
+5|L|V||Le corps de l'autre|Quelle partie du corps de {partenaire} aimerais-tu explorer le plus longtemps ? Comment ?|
+5|L|D||Doux ou brutal|Dans tes fantasmes, la passion est plutôt douce ou brutale ? Devine la réponse de {partenaire}.|
+5|L|F||Le vocal sans filtre|Tu oses envoyer à {partenaire} un vocal où tu décris ce que tu {lui} ferais en premier, sans rien adoucir ?|
+5|L|V||Ce que tu veux entendre|Quels mots veux-tu que {partenaire} te dise au moment le plus intense ?|
+5|L|C||Le jeu de pouvoir|Dans un jeu de pouvoir avec {partenaire}, tu serais…|Celui ou celle qui commande;Celui ou celle qui obéit;Les deux, à tour de rôle;Aucun, je veux l'égalité
+5|L|R||La limite ultime|Le premier dit la limite qu'il rêve de franchir avec l'autre. Le second dit s'il le suit, et jusqu'où.|
+5|L|V||Le fantasme à trois|Est-ce qu'un fantasme à trois t'a déjà traversé l'esprit ? Raconte la scène.|
+5|L|F||L'ordre ultime|Tu oses laisser {partenaire} te dicter la prochaine phrase que tu {lui} écriras, mot pour mot ?|
+5|L|D||Le lieu fou|Quel lieu fou pour un moment intime te tente le plus ? Devine celui de {partenaire}.|
+5|L|V||Le jouet|As-tu déjà eu envie d'introduire un jouet dans un moment à deux ? Lequel, et pour quoi faire ?|
+5|L|C||La durée|La nuit parfaite avec {partenaire} :|Une seule fois, mais inoubliable;Plusieurs rounds jusqu'au matin;Une lente montée qui dure des heures;Sauvage et rapide, puis on recommence
+5|L|F||La dernière carte|Tu oses dire à {partenaire} ce que tu veux qu'il se passe juste après ce jeu ?|
+5|C|V||Le fantasme réservé|Quel fantasme tu réserves à {partenaire} et à personne d'autre ? Décris-le sans pudeur.|
+5|C|F||La nuit imposée|Tu oses laisser {partenaire} choisir un fantasme dans ta liste, que vous vivrez ensemble, au moment qu'{il_elle} choisira ?|
+5|C|C||Notre prochaine folie|Votre prochaine nuit, ce sera…|Les yeux bandés du début à la fin;Un jeu de rôle complet;Interdiction de parler;Chacun son tour aux commandes
+5|C|V|*|Ce que j'aime quand on est intimes|Qu'est-ce que tu préfères chez {partenaire} dans vos moments les plus intimes ? Sois très {précis|précise|précis·e}.
+5|C|D|*|Le moment préféré|Quel a été votre moment intime le plus fort ? Devine celui que {partenaire} choisirait.
+5|C|R|*|Ce qu'on refait|Le premier dit ce qu'il voudrait refaire exactement pareil. Le second dit ce qu'il voudrait pousser plus loin.
+5|C|F||Le vocal pour la nuit|Tu oses envoyer à {partenaire} un vocal qu'{il_elle} écoutera seul·e ce soir, qui décrit ce que tu {lui} feras demain ?|
+5|C|V|*|Ce qui me rend {fou|folle|fou·folle} chez toi au lit|Quel geste de {partenaire}, dans l'intimité, te fait perdre la tête ?
+5|C|C||Le nouveau jeu|Le nouveau jeu que tu veux essayer avec {partenaire} :|Le bandeau;Les liens doux;Le jeu de la température;Le miroir
+5|C|F||Le rôle total|Tu oses jouer, une nuit entière, le rôle que {partenaire} va choisir pour toi ?|
+5|C|V||L'envie inavouée|Quelle envie tu n'as jamais osé proposer à {partenaire}, par peur de sa réaction ?|
+5|C|D||Ce qu'{il_elle} veut essayer|Qu'est-ce que {partenaire} meurt d'envie d'essayer avec toi, d'après toi ? Dis-le, puis dis ton envie à toi.|
+5|C|F||La liste secrète|Tu oses écrire à {partenaire} trois envies que vous n'avez jamais réalisées, classées de la plus douce à la plus folle ?|
+5|C|R||La surprise totale|Le premier décrit la surprise la plus osée qu'il pourrait faire à l'autre. Le second dit quand il la veut.|
+5|C|V||Le lieu interdit|Dans quel lieu interdit aimerais-tu te retrouver avec {partenaire}, et qu'est-ce que vous y feriez ?|
+5|C|C||Le rythme de la nuit|Votre prochaine nuit commencera par…|Un déshabillage lent;Un baiser contre le mur;Un massage qui dérape;Un jeu dont l'autre ignore les règles
+5|C|F|*|La confession au lit|Tu oses dire à {partenaire} ce que tu as toujours pensé pendant vos moments intimes, sans jamais le dire ?
+5|C|V|*|La nuit qui t'obsède|Quelle nuit avec {partenaire} te revient en tête quand tu es {seul|seule|seul·e} ?
+5|C|D||L'intensité|Sur 10, l'intensité que tu veux pour votre prochaine nuit ? Devine celle de {partenaire}.|
+5|N|V||Ce que je te ferais|Si tout était permis ce soir, sans conséquences, qu'est-ce que tu ferais à {partenaire} ? Sans détour.|
+5|N|F||L'aveu total|Tu oses dire à {partenaire}, sans filtre, ce que tu as imaginé avec {lui} quand tu étais {seul|seule|seul·e} ?|
+5|N|C||Une nuit, une seule|Une seule nuit avec {partenaire}, ce serait…|Je dis oui tout de suite;Oui, mais en secret;Non, j'aurais peur d'en vouloir plus;Déjà dans ma tête
+5|N|D||Ce qu'{il_elle} imagine|Qu'est-ce que {partenaire} imagine de toi dans l'intimité, d'après toi ? Dis-le, puis dis ce que toi tu imagines pour {lui}.|
+5|N|R||Le fantasme sur l'autre|Le premier avoue un fantasme qui concerne l'autre. Le second dit s'il le partage.|
+5|N|V||Ce qui ferait tomber les barrières|Qu'est-ce que {partenaire} devrait dire ou faire pour que tu craques complètement ce soir ?|
+5|N|F||La lettre à ne pas montrer|Tu oses écrire à {partenaire} ce que tu voudrais qu'il se passe entre vous, et de ne jamais le montrer à personne ?|
+5|N|C||Le premier contact|Le premier contact que tu voudrais avec {partenaire} :|Un baiser qui ne s'arrête pas;Des mains qui se cherchent;Un corps contre le mien;Un regard, puis plus rien ne compte
+5|N|V||Le désir brut|Décris, en une phrase crue, le désir que {partenaire} t'inspire en ce moment.|
+5|N|D||La première nuit imaginée|Comment se passerait votre première nuit ? Devine la version de {partenaire}.|
+5|N|F||Le vocal de la tentation|Tu oses envoyer à {partenaire} un vocal où tu dis exactement ce que tu ferais si {il_elle} sonnait chez toi dans une heure ?|
+5|N|V||La limite que tu franchirais|Quelle limite serais-tu {prêt|prête|prêt·e} à franchir avec {partenaire} ce soir ?|
+5|N|C||Après|Si quelque chose se passait entre vous, le lendemain…|On recommence;On en parle;On fait comme si de rien n'était;On devient autre chose
+5|N|R||La tentation finale|Le premier dit ce qu'il aimerait qu'il se passe après ce jeu. Le second dit ce qu'il y ajouterait.|
+5|N|V||Le fantasme interdit|Quel fantasme avec {partenaire} te semble trop interdit pour être dit ? Dis-le quand même, en entier.|
+5|N|F||Le dernier défi|Tu oses proposer à {partenaire} de se retrouver en vrai, sans ce jeu, pour voir ce qui se passe ?|
+5|N|D||Qui craquerait|Si vous vous retrouviez seul·e·s cette nuit, qui craquerait en premier ? Devine la réponse de {partenaire}.|
+5|N|V||Ce que tu n'avoueras qu'ici|Qu'est-ce que tu avoues à {partenaire} ce soir que tu n'avouerais jamais en face ?|
+5|N|C||Ce que je veux de toi|Ce que tu veux vraiment de {partenaire} :|Une nuit;Une histoire;Les deux;Je découvre en jouant
+5|N|F||Le mot de la fin|Tu oses finir cette phrase pour {partenaire} : « Ce que j'ai envie de te faire, c'est… » ?|

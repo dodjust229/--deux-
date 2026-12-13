@@ -1,0 +1,61 @@
+# Palier 1 · Complicité. Format : palier|public|catégorie|passé commun|titre|texte|options
+1|L|V||Le premier regard|Raconte à {partenaire} le moment exact où tu l'as {@remarqué|remarquée|remarqué·e} pour la première fois. Qu'est-ce qui t'a accroché·e ?|
+1|L|D||Le détail caché|Quel détail de toi {partenaire} n'a jamais remarqué ? Écris-le, puis devine celui que {il_elle} cache.|
+1|L|C||La soirée idéale|Si ce soir était parfait, il ressemblerait à quoi ?|Lumière basse et musique lente;Un dîner qui traîne jusqu'à minuit;Rire jusqu'à pleurer;Parler collé·e·s jusqu'à l'aube
+1|L|V||Le surnom secret|Si tu devais donner un surnom à {partenaire} que tu n'oserais pas dire devant les autres, ce serait lequel ?|
+1|L|F||Le compliment précis|Tu oses dire à {partenaire}, en {le_la} regardant dans les yeux, la chose de son physique qui t'attire le plus ?|
+1|L|D||Mon point faible|Quel est ton vrai point faible quand quelqu'un te plaît ? Devine ensuite celui de {partenaire}.|
+1|L|C||Ton style qui me fait craquer|Chez {partenaire}, ce qui te fait le plus d'effet en premier, c'est…|Sa voix;Son regard;Son sourire;Sa façon de bouger
+1|L|R||La première impression|Le premier dit ce qu'il a pensé de l'autre au tout début. Le second répond : vrai, faux, ou pire ?|
+1|L|V||Le parfum|Quelle odeur te fait penser à {partenaire} ? Si tu ne la connais pas encore, laquelle tu imagines ?|
+1|L|F||Trente secondes|Tu oses fixer {partenaire} dans les yeux pendant trente secondes sans rire ? Le premier qui craque dit un secret.|
+1|L|C||Le message parfait|Le message qui te ferait sourire bêtement en pleine journée, ce serait…|Un vocal à voix basse;Une photo inattendue;« Je pense à toi » sans raison;Une phrase un peu osée
+1|L|V||Ce que je n'ose pas demander|Quelle question tu voudrais poser à {partenaire} depuis longtemps sans jamais avoir osé ? Pose-la maintenant.|
+1|L|D||Le geste réflexe|Quand {partenaire} te plaît, quel petit geste trahit ton trouble ? Devine aussi le sien.|
+1|L|R||La chanson|Le premier propose une chanson qui lui fait penser à l'autre. Le second dit ce qu'elle lui inspire.|
+1|L|V||La tenue|Dans quelle tenue {partenaire} te fait le plus d'effet ? Sois {précis|précise|précis·e}.|
+1|L|C||L'endroit|Le lieu où tu aimerais te retrouver seul·e avec {partenaire} ce soir :|Une chambre d'hôtel;Une plage la nuit;Un rooftop;Chez toi, porte fermée
+1|L|F||La voix basse|Tu oses dire le prénom de {partenaire} de la voix la plus douce et la plus lente possible ?|
+1|L|D||La note|Sur 10, à quel point tu te sens {attiré|attirée|attiré·e} ce soir ? Devine le chiffre de {partenaire}.|
+1|L|V||Le rêve|As-tu déjà rêvé de {partenaire} ? Raconte ce rêve en détail.|
+1|L|R||Le défaut mignon|Le premier avoue un petit défaut de l'autre qu'il trouve craquant. Le second avoue s'il le fait exprès.|
+1|C|V||Le jour où j'ai su|À quel moment exact tu as su que {partenaire} comptait vraiment pour toi ?|
+1|C|D||Notre meilleur souvenir|Quel est ton souvenir préféré de vous deux ? Devine celui de {partenaire}.|
+1|C|C||Ce qui nous rapproche|Ce qui te rapproche le plus de {partenaire}, c'est…|Nos fous rires;Nos silences;Nos disputes réglées;Nos moments collés
+1|C|V||Ce que j'aime le matin|Qu'est-ce que tu aimes le plus chez {partenaire} quand {il_elle} vient de se réveiller ?|
+1|C|F||La déclaration|Tu oses dire à {partenaire} trois choses que tu aimes chez {lui}, sans réfléchir plus de dix secondes ?|
+1|C|R||Ce que je ne dis pas assez|Le premier dit ce qu'il ne dit pas assez à l'autre. Le second dit ce qu'il aimerait entendre plus souvent.|
+1|C|V||La petite manie|Quelle manie de {partenaire} te fait fondre alors que tu fais semblant de t'en plaindre ?|
+1|C|D||Le cadeau|Quel cadeau te toucherait le plus venant de {partenaire} ? Devine le sien.|
+1|C|C||Notre rendez-vous|Le prochain rendez-vous que tu veux avec {partenaire} :|Un week-end sans téléphone;Une soirée habillée;Un pique-nique tard le soir;Une journée au lit
+1|C|V||Le moment où tu m'as manqué|Quand est-ce que {partenaire} t'a le plus manqué ? Qu'est-ce que tu aurais voulu faire à ce moment-là ?|
+1|C|F||Le câlin chrono|Tu oses serrer {partenaire} contre toi pendant une minute entière, sans parler, la prochaine fois que vous serez ensemble ?|
+1|C|D||Ma façon d'aimer|Comment tu montres le plus ton amour : les mots, les gestes, le temps, les attentions ? Devine la façon de {partenaire}.|
+1|C|V||Ce qui m'a fait craquer chez toi|Qu'est-ce qui a fait basculer ton cœur vers {partenaire} ? Un geste, une phrase, un soir ?|
+1|C|R||Le rituel|Le premier propose un petit rituel rien qu'à vous deux. Le second l'accepte, le modifie ou en propose un autre.|
+1|C|C||Le compliment préféré|Le compliment que tu préfères recevoir de {partenaire} :|Sur mon corps;Sur mon caractère;Sur ce que je fais pour nous;Sur mon regard
+1|C|V||La photo|Quelle photo de {partenaire} tu regardes le plus souvent, et pourquoi celle-là ?|
+1|C|D||La chanson de nous|Quelle chanson serait celle de votre couple ? Devine le choix de {partenaire}.|
+1|C|V||Le futur proche|Qu'est-ce que tu as envie de vivre avec {partenaire} avant la fin de l'année ?|
+1|C|F||Le mot doux|Tu oses envoyer à {partenaire}, juste après cette carte, le message le plus doux que tu aies jamais écrit ?|
+1|C|R||La dispute|Le premier dit ce qui le calme le plus après une dispute. Le second promet ou négocie.|
+1|N|V||Pourquoi moi|Pourquoi tu as accepté de jouer avec {partenaire} ce soir ? La vraie raison.|
+1|N|D||La première pensée|Quelle a été ta toute première pensée en voyant {partenaire} ? Devine la sienne.|
+1|N|C||Ce qu'on est|Entre {partenaire} et toi, en ce moment, c'est plutôt…|De l'amitié qui chauffe;Un jeu de séduction;Un mystère;Je ne sais pas encore
+1|N|V||La rumeur|Qu'est-ce que les autres pourraient croire sur vous deux ? Et est-ce que ça te dérangerait ?|
+1|N|F||L'aveu léger|Tu oses dire à {partenaire} ce qui t'a donné envie de lui parler la première fois ?|
+1|N|R||Le type|Le premier décrit son type de personne. Le second dit s'il s'y reconnaît.|
+1|N|V||Le moment troublant|Y a-t-il eu un moment entre vous où tu t'es {dit|dite|dit·e} « tiens, il se passe quelque chose » ?|
+1|N|D||Le jaloux|Est-ce que tu serais un peu {jaloux|jalouse|jaloux·se} si {partenaire} flirtait avec quelqu'un d'autre ce soir ? Devine sa réponse.|
+1|N|C||Le premier pas|Entre vous deux, qui ferait le premier pas ?|Moi, sans hésiter;L'autre, sûrement;Personne, on attendrait;Ça dépend du verre
+1|N|V||Ce que je sais de toi|Qu'est-ce que tu crois savoir sur la vie sentimentale de {partenaire} ? Dis-le, {il_elle} confirmera ou pas.|
+1|N|F||La main|Tu oses décrire à {partenaire} ce que tu ferais si sa main frôlait la tienne par accident ?|
+1|N|D||Le rendez-vous imaginé|Si vous aviez un vrai rendez-vous, ce serait où ? Devine l'idée de {partenaire}.|
+1|N|V||L'attirance|Sur une échelle de « pas du tout » à « tu le sais déjà », à quel point {partenaire} te plaît ?|
+1|N|R||Ce que j'imagine|Le premier dit comment il imagine l'autre en couple. Le second corrige ou laisse planer.|
+1|N|C||Ce qui t'arrêterait|Ce qui t'empêcherait d'aller plus loin avec {partenaire} :|Notre amitié;Le regard des autres;La peur de tout gâcher;Rien du tout
+1|N|V||Le texto|Quel est le message de {partenaire} qui t'a fait le plus d'effet ? Pourquoi ?|
+1|N|D||La qualité|Quelle qualité de {partenaire} te plaît le plus ? Devine celle qu'{il_elle} préfère chez toi.|
+1|N|F||Le défi du regard|Tu oses dire « tu me plais » à {partenaire}, les yeux dans les yeux, et attendre sa réaction ?|
+1|N|V||La soirée qui aurait pu|Y a-t-il eu une soirée où il aurait pu se passer quelque chose entre vous ? Raconte.|
+1|N|R||Le pari|Le premier parie sur ce qui va se passer entre vous d'ici un mois. Le second relance la mise.|

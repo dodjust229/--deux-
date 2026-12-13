@@ -17,7 +17,7 @@ const player = (seat: 1 | 2, nickname: string, avatar: "masculin" | "feminin", o
 
 const base = (status: Snapshot["room"]["status"], total = 12): Snapshot => ({
   room: { id: "demo", status, current_index: 3, total, adult_enabled: false },
-  players: [player(1, "Tao", "masculin"), player(2, "Naya", "feminin")],
+  players: [player(1, "Kev", "masculin"), player(2, "Awa", "feminin")],
   my_player_id: "demo-1",
   my_seat: 1,
   my_consent: true,
@@ -116,8 +116,8 @@ export function previewDuoSnapshot(kind: string): DuoSnapshot {
   const seats = (status: DuoSnapshot["room"]["status"]): DuoSnapshot => ({
     room: { id: "demo", mode: "duos", status, current_index: status === "finished" ? 11 : 3, total: 12, adult_enabled: false },
     players: [
-      { id: "demo-1", seat: 1, duo_no: 1, nickname: "Tao", avatar: "masculin", online: true, adult_consent: true, selected_categories: ["decouverte", "complicite", "profondeur", "seduction"], cross_participation: true, receive_media: true },
-      { id: "demo-2", seat: 2, duo_no: 1, nickname: "Naya", avatar: "feminin", online: true, adult_consent: true, selected_categories: ["decouverte", "profondeur", "seduction"], cross_participation: true, receive_media: true },
+      { id: "demo-1", seat: 1, duo_no: 1, nickname: "Kev", avatar: "masculin", online: true, adult_consent: true, selected_categories: ["decouverte", "complicite", "profondeur", "seduction"], cross_participation: true, receive_media: true },
+      { id: "demo-2", seat: 2, duo_no: 1, nickname: "Awa", avatar: "feminin", online: true, adult_consent: true, selected_categories: ["decouverte", "profondeur", "seduction"], cross_participation: true, receive_media: true },
       { id: "demo-3", seat: 3, duo_no: 2, nickname: "Iris", avatar: "feminin", online: true, adult_consent: false, selected_categories: ["decouverte", "complicite", "seduction"], cross_participation: false, receive_media: true },
       { id: "demo-4", seat: 4, duo_no: 2, nickname: "Sacha", avatar: "masculin", online: false, adult_consent: true, selected_categories: ["decouverte", "complicite", "profondeur"], cross_participation: false, receive_media: false }
     ],

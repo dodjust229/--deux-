@@ -49,7 +49,7 @@ const MOMENTS: Record<Interaction["category"], MomentSet> = {
     deepen: [
       { title: "Le besoin derrière les mots", label: "Creuser", prompt: "Quel besoin se cache derrière ta réponse : être rassuré, compris, désiré, respecté ou autre chose ?" },
       { title: "Ce qui compte vraiment", label: "Creuser", prompt: "Qu'est-ce que cette réponse révèle sur ce qui compte le plus pour toi dans votre relation ?" },
-      { title: "La phrase difficile", label: "Creuser", prompt: "Complète cette phrase : « J'aimerais que tu comprennes mieux que… » Tu peux passer ton tour." }
+      { title: "La phrase difficile", label: "Creuser", prompt: "Complète cette phrase : « J'aimerais que tu comprennes mieux que… »" }
     ],
     reverse: [
       { title: "Écoute sans corriger", label: "Inverser", prompt: "Reformulez la réponse de l'autre sans la discuter ni vous défendre. Demandez ensuite : « Est-ce que j'ai bien compris ? »" },

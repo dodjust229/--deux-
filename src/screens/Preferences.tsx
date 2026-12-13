@@ -37,17 +37,6 @@ export function Preferences({ lang, prefs, onChange, onContinue, onBack }: Prefe
 
       <section className="panel prefs-panel">
         <div className="prefs-row">
-          <span className="prefs-row__label">{t("prefs.language")}</span>
-          <div className="segmented compact" role="radiogroup" aria-label={t("prefs.language")}>
-            {(["fr", "en"] as Lang[]).map((value) => (
-              <button key={value} type="button" role="radio" aria-checked={prefs.language === value} className={prefs.language === value ? "is-selected" : ""} onClick={() => set({ language: value })}>
-                {value === "fr" ? "Français" : "English"}
-              </button>
-            ))}
-          </div>
-        </div>
-
-        <div className="prefs-row">
           <span className="prefs-row__label">{t("prefs.theme")}</span>
           <div className="segmented compact" role="radiogroup" aria-label={t("prefs.theme")}>
             {(["dark", "light"] as const).map((value) => (

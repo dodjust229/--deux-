@@ -24,7 +24,11 @@ import {
   setRoomMediaPermission,
   setRoomKind,
   clearRoomPhotos,
-  cleanupExpiredRoomPhotos
+  cleanupExpiredRoomPhotos,
+  setV2Profile,
+  getV2Profile,
+  startV2Game,
+  v2Climb
 } from "./api";
 import { extractRoomId, getSelectedInterests, parseError, sessionFingerprint } from "./lib/protocol";
 import { deriveScene } from "./lib/scene";
@@ -40,14 +44,18 @@ import { Icon } from "./components/Icon";
 import { PhotoShare } from "./components/PhotoShare";
 import { Settings } from "./components/Settings";
 import { Safety } from "./components/Safety";
-import { Guide } from "./components/Guide";
 import { Stage } from "./components/Stage";
-import { SalonAmbiance } from "./components/SalonAmbiance";
 import type { StagePlayer } from "./components/Stage";
 import { Home } from "./screens/Home";
 import { Mode } from "./screens/Mode";
 import { Preferences as PreferencesScreen } from "./screens/Preferences";
 import { Enter } from "./screens/Enter";
+import { EntreeV2, type EntreeV2Values } from "./screens/EntreeV2";
+import { LobbyV2 } from "./screens/LobbyV2";
+import { PassSheet } from "./screens/PassSheet";
+import { PanicCover } from "./components/PanicCover";
+import { Legal, type LegalPage } from "./screens/Legal";
+import { PALIERS, isV2Card, palierOf, personalize, type V2Profile } from "./lib/v2";
 import { Lobby } from "./screens/Lobby";
 import { Game } from "./screens/Game";
 import { End } from "./screens/End";
@@ -110,7 +118,7 @@ export default function App() {
   const previewDuo = Boolean(previewMode?.startsWith("duo-"));
   const [identity, setIdentity] = useState<Identity | null>(() =>
     previewMode && previewMode !== "home"
-      ? { roomId: "demo", token: "demo", nickname: "Tao", avatar: "masculin", gameMode: previewDuo ? "duos" : new URLSearchParams(location.search).get("mode") === "custom" ? "custom" : "couple" }
+      ? { roomId: "demo", token: "demo", nickname: "Kev", avatar: "masculin", gameMode: previewDuo ? "duos" : new URLSearchParams(location.search).get("mode") === "custom" ? "custom" : "couple" }
       : readIdentity()
   );
   const [snapshot, setSnapshot] = useState<Snapshot | null>(() =>
@@ -134,7 +142,9 @@ export default function App() {
   const [busy, setBusy] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(() => import.meta.env.DEV && new URLSearchParams(location.search).has("reglages"));
   const [safeOpen, setSafeOpen] = useState(false);
-  const [guideOpen, setGuideOpen] = useState(false);
+  const [v2Profile, setV2ProfileState] = useState<V2Profile | null>(null);
+  const [legalPage, setLegalPage] = useState<LegalPage | null>(null);
+  const [passOpen, setPassOpen] = useState(() => new URLSearchParams(location.search).get("paiement") === "retour");
   const [customDeck, setCustomDeck] = useState<string[]>([]);
   const [customError, setCustomError] = useState("");
   const [copied, setCopied] = useState(false);
@@ -301,6 +311,19 @@ export default function App() {
     return () => { alive = false; };
   }, [identity, snapshot?.room.status, snapshot?.interaction_id, previewMode]);
 
+  /* v2 : pronoms et statut commun, relus pendant l'attente et à chaque carte. */
+  const playerKey = snapshot?.players.map((player) => `${player.id}:${player.adult_consent}`).join("|") ?? "";
+  useEffect(() => {
+    if (previewMode || !identity || identity.gameMode !== "couple") return;
+    let alive = true;
+    const load = () => getV2Profile(identity.roomId, identity.token)
+      .then((profile) => { if (alive) setV2ProfileState(profile); })
+      .catch(() => undefined);
+    void load();
+    const timer = snapshot?.room.status === "waiting" ? window.setInterval(load, 3000) : 0;
+    return () => { alive = false; if (timer) window.clearInterval(timer); };
+  }, [identity, previewMode, playerKey, snapshot?.room.status, snapshot?.interaction_id]);
+
   const run = useCallback(
     async (action: () => Promise<unknown>, after = true) => {
       setBusy(true);
@@ -320,7 +343,7 @@ export default function App() {
   );
 
   /* ---------- Entrées / sorties ---------- */
-  async function enter({ nickname, persona, code }: { nickname: string; persona: "masculin" | "feminin"; code: string }) {
+  async function enter({ nickname, persona, code }: { nickname: string; persona: "masculin" | "feminin"; code: string }): Promise<Identity | null | void> {
     const name = nickname.trim();
     if (name.length < 2) return setError("Choisis un prénom de jeu d'au moins 2 caractères.");
     const mode = entry?.mode ?? "create";
@@ -364,10 +387,27 @@ export default function App() {
       setIdentity(nextIdentity);
       setEntry(null);
       history.replaceState({}, "", `${location.pathname}?room=${result.room_id}`);
+      return nextIdentity;
     } catch (caught) {
       setError(parseError(caught).message);
+      return null;
     } finally {
       setBusy(false);
+    }
+  }
+
+  /* v2 : l'écran d'entrée unique enregistre aussi l'accord 18+ et le profil secret. */
+  async function enterV2(values: EntreeV2Values) {
+    const joined = await enter({ nickname: values.nickname, persona: values.persona, code: values.code });
+    if (!joined || joined.gameMode !== "couple") return;
+    try {
+      await setAdultConsent(joined.roomId, joined.token, values.adult);
+      await setV2Profile(joined.roomId, joined.token, {
+        pronoun: values.pronoun, relation: values.relation, maxPalier: values.maxPalier, passeCommun: values.passeCommun
+      });
+      setV2ProfileState(await getV2Profile(joined.roomId, joined.token));
+    } catch (caught) {
+      setError(parseError(caught).message);
     }
   }
 
@@ -432,8 +472,17 @@ export default function App() {
 
   const interaction = useMemo(() => {
     const custom = identity?.gameMode === "custom" ? resolveCustomInteraction(snapshot?.interaction_id ?? null, customDeck) : null;
-    return custom ?? snapshot?.interaction ?? null;
-  }, [identity?.gameMode, snapshot?.interaction, snapshot?.interaction_id, customDeck]);
+    const base = custom ?? snapshot?.interaction ?? null;
+    if (!base || !isV2Card(base.id) || !snapshot) return base;
+    const pronounOf = (id?: string) => v2Profile?.players.find((player) => player.id === id)?.pronoun ?? null;
+    const mine = snapshot.players.find((player) => player.id === snapshot.my_player_id);
+    const theirs = snapshot.players.find((player) => player.id !== snapshot.my_player_id);
+    return personalize(
+      base,
+      { name: mine?.nickname ?? identity?.nickname ?? "toi", pronoun: pronounOf(mine?.id) },
+      theirs ? { name: theirs.nickname, pronoun: pronounOf(theirs.id) } : null
+    );
+  }, [identity?.gameMode, identity?.nickname, snapshot, customDeck, v2Profile]);
   const shared = useMemo(() => identity?.gameMode === "duos" && snapshot
     ? getSelectedInterests([], snapshot.players.map(player => player.selected_categories))
     : getSelectedInterests(selected, [snapshot?.other_categories]), [identity?.gameMode, snapshot, selected]);
@@ -517,16 +566,6 @@ export default function App() {
 
   return (
     <div className="app">
-      {/* Fond animé du salon : monté à la racine. Dans un écran animé (.game, .duo-page),
-          le transform de page-in crée un bloc conteneur et rogne le calque fixed. */}
-      {snapshot && (
-        <SalonAmbiance
-          salon={identity?.gameMode === "duos" ? "duos" : "couple"}
-          level={(snapshot.room.level ?? snapshot.interaction?.level ?? 1) as 1 | 2 | 3 | 4}
-          paused={snapshot.room.status === "paused"}
-          waiting={Boolean(snapshot.my_answer && !snapshot.revealed)}
-        />
-      )}
       {!(
         identity &&
         snapshot &&
@@ -609,7 +648,10 @@ export default function App() {
             onSelect={(mode) => {
               setFlowMode(mode);
               setError("");
-              setStage("prefs");
+              if (mode === "couple") {
+                setEntry({ mode: "create", code: "", gameMode: "couple" });
+                setStage("enter");
+              } else setStage("prefs");
             }}
             onBack={() => setStage("home")}
           />
@@ -625,6 +667,19 @@ export default function App() {
               setStage("enter");
             }}
             onBack={() => setStage("mode")}
+          />
+        ) : (entry?.gameMode ?? "couple") === "couple" ? (
+          <EntreeV2
+            mode={entry?.mode ?? "create"}
+            onOpenRules={() => setLegalPage("age")}
+            initialCode={entry?.code ?? ""}
+            busy={busy}
+            error={error}
+            onBack={() => {
+              setError("");
+              setStage(entry?.mode === "join" ? "home" : "mode");
+            }}
+            onSubmit={(values) => void enterV2(values)}
           />
         ) : (
           <Enter
@@ -665,8 +720,21 @@ export default function App() {
             isHost={snapshot.my_seat === 1}
             busy={busy}
             onSafe={() => setSafeOpen(true)}
-            onOpenGuide={() => setGuideOpen(true)}
             lang={prefs.language}
+          />
+        ) : identity.gameMode === "couple" ? (
+          <LobbyV2
+            me={mePlayer}
+            other={otherPlayer}
+            profile={v2Profile}
+            isHost={snapshot.my_seat === 1}
+            inviteUrl={inviteUrl}
+            copied={copied}
+            busy={busy}
+            onCopy={copyInvite}
+            onLaunch={() => identity && void run(() => startV2Game(identity.roomId, identity.token))}
+            onLeave={exitRoom}
+            onUnlock={() => setPassOpen(true)}
           />
         ) : (
           <Lobby
@@ -692,7 +760,6 @@ export default function App() {
             onLaunchCustom={launchCustom}
             customError={customError}
             isHost={snapshot.my_seat === 1}
-            onOpenGuide={() => setGuideOpen(true)}
             onOpenSettings={() => setSettingsOpen(true)}
           />
         )
@@ -721,7 +788,6 @@ export default function App() {
             onPermissions={(permissions) => identity && void run(() => setDuoPermissions(identity.roomId, identity.token, permissions))}
             onLeave={exitRoom}
             onSafe={() => setSafeOpen(true)}
-            onOpenGuide={() => setGuideOpen(true)}
             lang={prefs.language}
           />
         ) : (
@@ -741,8 +807,21 @@ export default function App() {
             onNext={() => identity && void run(() => nextInteraction(identity.roomId, identity.token))}
             onResume={() => identity && void run(() => setPause(identity.roomId, identity.token, false))}
             onSafe={() => setSafeOpen(true)}
-            onOpenGuide={() => setGuideOpen(true)}
             lang={prefs.language}
+            palierLabel={isV2Card(interaction.id) ? `${palierOf(interaction.id)} · ${PALIERS[palierOf(interaction.id) ?? 1].name}` : undefined}
+            climb={isV2Card(interaction.id) ? (
+              <div className="climb-bar" role="group" aria-label="Rythme de la partie">
+                <span className="climb-bar__palier">Palier {palierOf(interaction.id)} · {PALIERS[palierOf(interaction.id) ?? 1].name}</span>
+                <button className="secondary" type="button" data-testid="climb-stay" disabled={busy}
+                  onClick={() => identity && void run(async () => { await v2Climb(identity.roomId, identity.token, "rester"); setNotice("On reste à ce palier encore un moment."); })}>
+                  On reste là
+                </button>
+                <button className="secondary" type="button" data-testid="climb-down" disabled={busy || palierOf(interaction.id) === 1}
+                  onClick={() => identity && void run(async () => { await v2Climb(identity.roomId, identity.token, "redescendre"); setNotice("On redescend d'un palier."); })}>
+                  On redescend
+                </button>
+              </div>
+            ) : undefined}
           />
         )
       ) : (
@@ -770,10 +849,24 @@ export default function App() {
 
       <footer className="footer">
         <span>QSPICY · un espace pour se parler vraiment</span>
-        <span>Consentement · Respect · Complicité</span>
+        <span className="footer__links">
+          <button type="button" onClick={() => setLegalPage("age")}>18+ et consentement</button>
+          <button type="button" onClick={() => setLegalPage("confidentialite")}>Confidentialité</button>
+          <button type="button" onClick={() => setLegalPage("conditions")}>Conditions</button>
+        </span>
       </footer>
 
-      <Guide open={guideOpen} lang={prefs.language} reducedMotion={prefs.reducedMotion || systemReduced} onClose={() => setGuideOpen(false)} />
+      <Legal page={legalPage} onChange={setLegalPage} onClose={() => setLegalPage(null)} />
+
+
+      {identity && <PanicCover />}
+
+      <PassSheet
+        open={passOpen}
+        onClose={() => setPassOpen(false)}
+        room={identity && identity.gameMode === "couple" ? { roomId: identity.roomId, token: identity.token } : null}
+        onLinked={() => identity && void getV2Profile(identity.roomId, identity.token).then(setV2ProfileState).catch(() => undefined)}
+      />
 
       <Safety
         open={safeOpen}
@@ -827,7 +920,6 @@ export default function App() {
         adultEnabled={Boolean(snapshot?.room.adult_enabled)}
         onLeaveAdult={() => identity && void run(() => setAdultConsent(identity.roomId, identity.token, false))}
         onLeaveRoom={exitRoom}
-        onOpenGuide={() => { setSettingsOpen(false); setGuideOpen(true); }}
         lang={prefs.language}
         busy={busy}
       />

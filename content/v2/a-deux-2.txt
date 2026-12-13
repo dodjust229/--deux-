@@ -1,0 +1,61 @@
+# Palier 2 · Séduction
+2|L|V||Le baiser imaginé|Décris à {partenaire} le baiser que tu {lui} donnerais si vous étiez seul·e·s là, maintenant : où, comment, combien de temps.|
+2|L|C||La zone sensible|L'endroit où un baiser te ferait le plus d'effet :|Le cou;Le creux du dos;L'intérieur du poignet;Juste sous l'oreille
+2|L|D||Mon arme secrète|Quelle est ton arme de séduction la plus efficace ? Devine celle de {partenaire}.|
+2|L|F||La voix qui trouble|Tu oses envoyer à {partenaire} un vocal de dix secondes où tu dis seulement son prénom, de ta voix la plus troublante ?|
+2|L|V||Ce que tu regardes|Quand {partenaire} ne te voit pas, sur quelle partie de son corps ton regard s'attarde ?|
+2|L|R||La tension|Le premier décrit un moment où il a senti une vraie tension entre vous. Le second dit ce qu'il ressentait au même instant.|
+2|L|C||Le rythme|Pour te séduire, il faut plutôt…|Prendre son temps;Être direct·e;Me faire rire;Me faire attendre
+2|L|V||La phrase qui fait fondre|Quelle phrase, dite au bon moment par {partenaire}, te ferait perdre tes moyens ?|
+2|L|F||Le slow imaginaire|Tu oses décrire comment tu danserais un slow avec {partenaire} : où seraient tes mains, à quelle distance serait ton visage ?|
+2|L|D||Le frisson|Où aimerais-tu sentir le souffle de {partenaire} ? Devine où {il_elle} voudrait sentir le tien.|
+2|L|V||La tenue de ce soir|Si {partenaire} pouvait choisir ce que tu portes pour {lui} ce soir, tu crois qu'{il_elle} choisirait quoi ?|
+2|L|C||Le premier contact|Le premier contact qui te ferait frissonner :|Une main sur la nuque;Des doigts qui frôlent ma taille;Un front contre le mien;Une main qui serre la mienne
+2|L|R||La provocation|Le premier lance une phrase pour provoquer l'autre. Le second répond sur le même ton, en montant d'un cran.|
+2|L|V||Le corps de l'autre|Qu'est-ce que tu trouves irrésistible dans la façon dont {partenaire} bouge ?|
+2|L|F||Le regard qui descend|Tu oses regarder {partenaire} de haut en bas, lentement, en disant ce que tu penses à voix haute ?|
+2|L|D||Lent ou passionné|Ton premier baiser idéal serait lent ou passionné ? Devine la réponse de {partenaire}.|
+2|L|V||L'odeur de sa peau|Si tu pouvais respirer {partenaire} de près, à quel endroit tu commencerais ?|
+2|L|C||Le compliment osé|Le compliment que tu aimerais entendre de {partenaire} ce soir :|« Tu es irrésistible »;« Je pense à toi la nuit »;« Ta bouche me rend fou·folle »;« J'ai envie de toi »
+2|L|R||Le jeu des mains|Le premier dit où il poserait ses mains sur l'autre pour un câlin. Le second dit où il les guiderait ensuite.|
+2|L|V||Le moment parfait|Décris l'ambiance parfaite pour que {partenaire} te séduise : lumière, musique, distance.|
+2|C|V||Ce qui me rend fou|Quel geste de {partenaire} te rend complètement {fou|folle|fou·folle}, même s'{il_elle} ne le fait pas exprès ?|
+2|C|D||Le baiser préféré|Quel genre de baiser de {partenaire} tu préfères ? Devine le sien.|
+2|C|C||Le réveil|Le réveil que tu aimerais avoir avec {partenaire} :|Des baisers dans le cou;Un petit-déjeuner au lit;Un câlin qui dure;Un réveil qui ne laisse pas sortir du lit
+2|C|F||Le baiser de cinéma|Tu oses promettre à {partenaire} un baiser de cinéma la prochaine fois que vous vous voyez, sans prévenir ?|
+2|C|V||Le jour où {il_elle} était irrésistible|Raconte à {partenaire} un jour où {il_elle} était tellement {@beau|belle|beau·elle} que tu as eu du mal à te concentrer.|
+2|C|R||La séduction oubliée|Le premier dit un geste de séduction qu'on a arrêté de faire. Le second propose de le reprendre, en mieux.|
+2|C|V||Ce qui m'attire encore plus qu'avant|Qu'est-ce qui t'attire plus aujourd'hui chez {partenaire} qu'au début ?|
+2|C|C||Notre soirée à deux|Pour une soirée rien qu'à deux, tu veux…|Un bain chaud ensemble;Un massage à tour de rôle;Un film qu'on ne regarde pas;Une soirée habillée puis déshabillée
+2|C|D||Mon point sensible|Quel endroit de ton corps réagit le plus aux caresses de {partenaire} ? Devine le sien.|
+2|C|V||Le message de la journée|Quel message coquin aimerais-tu recevoir de {partenaire} en pleine journée ?|
+2|C|F||Le massage promis|Tu oses offrir à {partenaire} un massage de dix minutes, où {il_elle} choisit l'endroit ?|
+2|C|V||La tenue interdite|Quelle tenue aimerais-tu voir porter à {partenaire}, juste pour toi ?|
+2|C|R||Le rendez-vous coquin|Le premier propose un lieu inattendu pour un rendez-vous coquin. Le second en propose un encore plus osé.|
+2|C|D||Ce qui nous allume|Qu'est-ce qui vous met le plus en condition : les mots, les regards, le contact ? Devine la réponse de {partenaire}.|
+2|C|V||Le parfum sur ta peau|Quel parfum veux-tu que {partenaire} porte la prochaine fois, rien que pour toi ?|
+2|C|C||Le geste en public|En public, le geste discret qui te trouble le plus venant de {partenaire} :|Une main dans le bas du dos;Un regard appuyé;Un mot glissé à l'oreille;Un pied qui frôle sous la table
+2|C|F||Le mot à l'oreille|Tu oses écrire à {partenaire} ce que tu {lui} murmurerais à l'oreille pour {le_la} faire rougir ?|
+2|C|V||Le baiser qu'on n'a pas encore eu|Quel baiser tu n'as encore jamais donné à {partenaire} et que tu meurs d'envie de {lui} donner ?|
+2|C|D||Ce que je préfère chez toi|Quelle partie de ton corps {partenaire} préfère, d'après toi ? Devine, puis dis la tienne préférée chez {lui}.|
+2|C|R||La surprise|Le premier imagine une surprise sensuelle pour l'autre. Le second ajoute un détail.|
+2|N|V||Tu me plais quand|Dans quelle situation {partenaire} te plaît le plus ? Décris la scène exacte.|
+2|N|D||Le baiser|Est-ce que tu as déjà imaginé embrasser {partenaire} ? Devine sa réponse.|
+2|N|C||Le flirt|Entre vous deux, le flirt c'est plutôt…|Des regards qui durent trop;Des blagues à double sens;Des messages tard le soir;Rien… officiellement
+2|N|F||La phrase de drague|Tu oses sortir à {partenaire} ta meilleure phrase de drague, sérieusement ?|
+2|N|V||Ce qui me trouble chez toi|Qu'est-ce qui, chez {partenaire}, te trouble sans que tu saches pourquoi ?|
+2|N|R||Le test|Le premier dit ce qu'il ferait pour séduire l'autre. Le second note la tentative sur 10.|
+2|N|V||La limite floue|Jusqu'où vous êtes déjà allé·e·s dans le flirt sans jamais en parler ? Mets des mots dessus.|
+2|N|C||Si on s'embrassait|Si vous vous embrassiez ce soir, ce serait…|Une erreur délicieuse;Une évidence;Un risque à prendre;Le début de quelque chose
+2|N|D||La tenue|Quelle tenue de {partenaire} t'a le plus marqué·e ? Devine celle qu'{il_elle} a remarquée chez toi.|
+2|N|V||Le fantasme léger|As-tu déjà eu une pensée un peu trop chaude à propos de {partenaire} ? Raconte-la en entier.|
+2|N|F||Le compliment physique|Tu oses complimenter {partenaire} sur une partie précise de son corps, sans détourner le regard ?|
+2|N|V||La danse|Si vous dansiez collé·e·s ce soir, qui mènerait ? Et jusqu'où ?|
+2|N|R||La jalousie|Le premier avoue un moment où il a été un peu jaloux à cause de l'autre. Le second dit s'il l'avait remarqué.|
+2|N|C||L'ascenseur bloqué|Si vous restiez coincé·e·s tous les deux dans un ascenseur, tu…|Parlerais pour cacher ton trouble;Me fixerais sans rien dire;Te rapprocherais;Attendrais que je bouge
+2|N|D||Le signe|Quel signe ferait comprendre à {partenaire} que tu as envie de {le_la} séduire ? Devine son signe à {lui}.|
+2|N|V||L'attirance physique|Qu'est-ce qui t'attire physiquement chez {partenaire}, en trois mots ?|
+2|N|F||Le message de minuit|Tu oses envoyer à {partenaire}, ce soir à minuit, un message qui commence par « Je n'arrête pas de penser à… » ?|
+2|N|V||La première fois que tu l'as trouvé·e sexy|À quel moment tu as trouvé {partenaire} sexy pour la première fois ?|
+2|N|D||La proximité|À quelle distance de toi {partenaire} devrait-{il_elle} être pour que tu perdes tes moyens ? Devine la sienne.|
+2|N|R||Le secret partagé|Le premier dit une chose qu'il n'a jamais osé dire à l'autre sur son attirance. Le second répond par un aveu du même niveau.|

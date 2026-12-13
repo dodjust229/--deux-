@@ -73,7 +73,7 @@ export function sanitizePreferences(raw: unknown): Preferences {
     sound: source.sound === true,
     volume: clampVolume(source.volume),
     ambience,
-    language: source.language === "en" ? "en" : "fr",
+    language: "fr", // v2 : français uniquement (l'anglais est retiré du jeu)
     intensity,
     // Le palier technique n'est plus un choix joueur. Le moteur le déduit du contenu servi.
     gameLevel: 2,

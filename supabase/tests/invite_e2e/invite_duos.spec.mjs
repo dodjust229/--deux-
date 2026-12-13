@@ -48,6 +48,14 @@ async function joinByLink(p, url, nickname) {
   await p.goto(url, { waitUntil: "networkidle2" });
   await wait(p, '[data-testid="nickname"]');
   await p.type('[data-testid="nickname"]', nickname);
+  // Les liens sans paramètre de mode ouvrent l'entrée v2 par défaut.
+  // Renseigner le profil v2 permet au serveur de retourner ensuite le vrai room_kind
+  // (DUOS ou Personnalisé), même si le paramètre du lien a disparu.
+  if (await p.$('[data-testid="pronoun-il"]')) {
+    await p.click('[data-testid="pronoun-il"]');
+    await p.click('[data-testid="relation-couple"]');
+    await p.click('[data-testid="adult"]');
+  }
   await p.click('[data-testid="persona-feminin"]');
   await p.click('[data-testid="enter-submit"]');
 }
@@ -93,7 +101,7 @@ try {
   await joinByLink(customGuest, truncated, "InvitePerso");
   await bodyHas(customGuest, "En attente du lancement par l'hôte", 30000).catch(() => {});
   ok("D05 un lien tronqué fait quand même arriver l'invité dans le salon Personnalisé",
-    Boolean(await text(customGuest, ".custom-panel__count")), await text(customGuest, ".custom-panel__count"));
+    Boolean(await customGuest.$("#custom-interest")), await text(customGuest, "#custom-interest"));
   ok("D06 l'invité du lien tronqué ne voit aucun bouton de lancement catalogue",
     (await customGuest.$('[data-testid="launch"]')) === null);
 } catch (error) {
