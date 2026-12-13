@@ -54,6 +54,7 @@ import { EntreeV2, type EntreeV2Values } from "./screens/EntreeV2";
 import { LobbyV2 } from "./screens/LobbyV2";
 import { PassSheet } from "./screens/PassSheet";
 import { PanicCover } from "./components/PanicCover";
+import { PAYMENTS_ENABLED, PHOTOS_ENABLED } from "./lib/features";
 import { Legal, type LegalPage } from "./screens/Legal";
 import { PALIERS, isV2Card, palierOf, personalize, type V2Profile } from "./lib/v2";
 import { Lobby } from "./screens/Lobby";
@@ -836,7 +837,7 @@ export default function App() {
         </main>
       )}
 
-      {!previewMode && identity && snapshot && snapshot.room.status !== "finished" && (
+      {PHOTOS_ENABLED && !previewMode && identity && snapshot && snapshot.room.status !== "finished" && (
         <PhotoShare
           roomId={identity.roomId}
           token={identity.token}
@@ -861,12 +862,12 @@ export default function App() {
 
       {identity && <PanicCover />}
 
-      <PassSheet
+      {PAYMENTS_ENABLED && <PassSheet
         open={passOpen}
         onClose={() => setPassOpen(false)}
         room={identity && identity.gameMode === "couple" ? { roomId: identity.roomId, token: identity.token } : null}
         onLinked={() => identity && void getV2Profile(identity.roomId, identity.token).then(setV2ProfileState).catch(() => undefined)}
-      />
+      />}
 
       <Safety
         open={safeOpen}
