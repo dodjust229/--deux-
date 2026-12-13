@@ -1,0 +1,61 @@
+# Palier 3 · Fantasmes (18+)
+3|L|V||Le fantasme avoué|Quel fantasme tu n'as jamais dit à voix haute ? Dis-le à {partenaire}, même à moitié.|
+3|L|C||Le décor|Le décor de ton fantasme le plus fréquent :|Une chambre d'hôtel inconnue;Dehors, à la tombée de la nuit;Un lieu où on risque d'être surpris;Chez moi, mais tout est différent
+3|L|D||Dominer ou se laisser faire|Dans un fantasme, tu préfères mener ou te laisser guider ? Devine la préférence de {partenaire}.|
+3|L|R||Le scénario à deux voix|Le premier commence un scénario de fantasme en deux phrases. Le second écrit la suite, en montant la température.|
+3|L|V||Les mots qui allument|Quels mots, chuchotés par {partenaire}, suffiraient à t'allumer complètement ?|
+3|L|C||L'ambiance|Pour un moment très intime, tu choisis…|Le noir complet;Une lumière tamisée;En pleine lumière;Les yeux bandés
+3|L|F||La confession écrite|Tu oses écrire à {partenaire}, en une phrase, ce que tu aimerais qu'{il_elle} te fasse si tout était permis ?|
+3|L|V||Le rôle|Si tu devais jouer un rôle pour séduire {partenaire} toute une nuit, lequel tu choisirais ?|
+3|L|D||Le tabou|Quel sujet intime te gêne le plus à aborder ? Devine celui de {partenaire}.|
+3|L|C||Le jeu|Le jeu sensuel qui te tente le plus :|Les yeux bandés;Les mains attachées, doucement;Un strip-tease;Un jeu de rôle
+3|L|V||Le lieu interdit|Quel lieu interdit te fait fantasmer, même si tu n'oserais jamais ?|
+3|L|R||Le désir caché|Le premier décrit un désir qu'il garde pour lui. Le second dit s'il le partage, le comprend ou s'en étonne.|
+3|L|V||Ce qui t'excite le plus|Qu'est-ce qui t'excite le plus avant même le premier contact : l'attente, les mots, le regard ?|
+3|L|F||Le portrait sensuel|Tu acceptes de décrire {partenaire} comme le personnage principal de ton fantasme, en trois phrases ?|
+3|L|D||Le moment de la journée|À quel moment de la journée ton désir est-il le plus fort ? Devine celui de {partenaire}.|
+3|L|C||La tenue de fantasme|La tenue qui te ferait le plus d'effet sur {partenaire} :|Une chemise ouverte et rien d'autre;De la lingerie;Un uniforme;Rien du tout
+3|L|V||La lenteur|Préfères-tu qu'on te fasse attendre longtemps, ou qu'on te prenne par surprise ? Explique.|
+3|L|R||La liste|Le premier cite trois mots qui résument son fantasme. Le second devine le fantasme entier.|
+3|L|V||Le son|Quel son de {partenaire} aimerais-tu entendre dans un moment très intime ?|
+3|L|D||Sage ou sauvage|Dans l'intimité, tu te vois plutôt sage ou sauvage ? Devine comment tu vois {partenaire}.|
+3|C|V||Le fantasme de nous|Quel fantasme tu aimerais vivre avec {partenaire}, et seulement avec {lui} ?|
+3|C|C||Notre première folie|La première folie que tu aimerais tenter avec {partenaire} :|Un week-end sans vêtements;Un jeu de rôle complet;Un lieu insolite;Une nuit sans dormir
+3|C|D||Ce que je n'ose pas demander|Qu'est-ce que tu n'as jamais osé demander à {partenaire} dans l'intimité ? Devine ce qu'{il_elle} n'ose pas te demander.|
+3|C|R||La nuit idéale|Le premier décrit le début de votre nuit idéale. Le second décrit la fin.|
+3|C|V||Le scénario de retrouvailles|Après une semaine loin l'un·e de l'autre, comment tu imagines vos retrouvailles avec {partenaire}, porte fermée ?|
+3|C|F||Le message brûlant|Tu oses envoyer à {partenaire} un message qui décrit ce que tu aimerais {lui} faire la prochaine fois ?|
+3|C|C||Ce qui manque|Ce que tu aimerais ajouter à votre intimité :|Plus de lenteur;Plus d'audace;Plus de mots;Plus de surprises
+3|C|V||Le fantasme qu'on partage peut-être|Quel fantasme tu soupçonnes {partenaire} d'avoir, sans qu'{il_elle} te l'ait jamais dit ?|
+3|C|D||L'endroit de la maison|Quel endroit de la maison te donne des idées avec {partenaire} ? Devine le sien.|
+3|C|V||La tenue que tu caches|Y a-t-il une tenue que tu n'as jamais osé porter pour {partenaire} ? Décris-la.|
+3|C|R||Le jeu de rôle|Le premier propose un jeu de rôle pour vous deux. Le second choisit son personnage.|
+3|C|C||La photo|Une photo sensuelle de toi, pour {partenaire}, ce serait…|Suggestive, presque rien;Un détail de mon corps;Une tenue choisie pour toi;Jamais, je préfère les mots
+3|C|V||La règle à briser|Quelle règle de votre intimité aimerais-tu briser, juste une fois ?|
+3|C|F||Le programme|Tu acceptes d'écrire à {partenaire} le programme de votre prochaine soirée intime, heure par heure ?|
+3|C|D||Le mot de passe|Si vous aviez un mot secret pour dire « j'ai envie de toi » devant les autres, ce serait lequel ? Devine celui de {partenaire}.|
+3|C|V||Le fantasme d'avant|Y a-t-il un fantasme que tu avais avant de connaître {partenaire} et qui a changé depuis ?|
+3|C|C||La durée|Une nuit avec {partenaire}, idéalement, ça dure…|Le temps qu'il faut;Jusqu'au lever du soleil;Tout un week-end;Plusieurs fois, plusieurs pauses
+3|C|R||L'audace|Le premier dit quelque chose qu'il aimerait que l'autre ose plus. Le second dit jusqu'où il est prêt.|
+3|C|V||Ton fantasme sur {lui}|Comment imagines-tu {partenaire} quand {il_elle} perd complètement le contrôle ?|
+3|C|D||Doux ou intense|Ce soir, tu aurais envie de douceur ou d'intensité ? Devine l'envie de {partenaire}.|
+3|N|V||Le fantasme interdit|As-tu déjà fantasmé sur {partenaire} ? Raconte ce que tu peux sans rougir… ou en rougissant.|
+3|N|C||Si une nuit arrivait|Si une nuit arrivait entre vous, ce serait…|Une parenthèse secrète;Le début d'une histoire;Une erreur que je referais;Une évidence
+3|N|D||Ce que tu imagines|Comment tu imagines {partenaire} dans l'intimité : doux·ce, joueur·se, intense ? Devine ce qu'{il_elle} imagine de toi.|
+3|N|R||Le scénario impossible|Le premier imagine une situation où vous finiriez par vous embrasser. Le second dit si ça marcherait.|
+3|N|V||La pensée de la nuit|T'es-tu déjà endormi·e en pensant à {partenaire} ? Qu'est-ce qui te passait par la tête ?|
+3|N|F||L'aveu brûlant|Tu oses dire à {partenaire} ce que tu ferais si vous n'aviez aucune raison de vous retenir ce soir ?|
+3|N|C||Ce qui te retient|Ce qui te retient vraiment avec {partenaire} :|Rien, je n'attends qu'un signe;Notre amitié;Le timing;La peur de m'attacher
+3|N|V||Le détail qui excite|Quel détail de {partenaire} t'a déjà donné des idées qu'on ne dit pas en public ?|
+3|N|D||Le premier geste|Si vous passiez la nuit ensemble, quel serait ton premier geste ? Devine celui de {partenaire}.|
+3|N|V||Le lieu|Si tu devais imaginer une première nuit avec {partenaire}, ce serait où ?|
+3|N|R||La tentation|Le premier décrit le moment où il a été le plus tenté par l'autre. Le second dit s'il s'en est rendu compte.|
+3|N|C||Le rythme imaginé|Entre vous deux, une première fois serait plutôt…|Lente et pleine de tension;Brûlante et sans réfléchir;Maladroite et drôle;Inoubliable
+3|N|F||La description|Tu acceptes de décrire à {partenaire}, en deux phrases, le baiser qui pourrait tout faire basculer entre vous ?|
+3|N|V||Le secret de tes envies|Quelle envie précise as-tu eue à propos de {partenaire} et que tu n'as jamais avouée ?|
+3|N|D||Qui craquerait|Qui de vous deux craquerait en premier ? Devine la réponse de {partenaire}.|
+3|N|V||Le fantasme de la tenue|Dans quelle tenue {partenaire} t'apparaît quand tu laisses ton imagination filer ?|
+3|N|C||Le message|Le message qui te ferait craquer venant de {partenaire} ce soir :|« Tu es où ? »;« Je n'arrête pas de penser à toi »;« Viens »;Une photo sans un mot
+3|N|R||La limite|Le premier dit jusqu'où il serait prêt à aller ce soir dans ce jeu. Le second dit la sienne.|
+3|N|V||Le désir assumé|Si tu devais avouer ton désir pour {partenaire} en une seule phrase, ce serait laquelle ?|
+3|N|D||La première nuit|Une première nuit entre vous serait plutôt douce ou intense ? Devine ce qu'en pense {partenaire}.|

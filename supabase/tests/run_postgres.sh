@@ -259,3 +259,16 @@ echo "Rechecking audit regressions and invitation flows after migration 26"
 "${PSQL[@]}" -d "$DB" -f "supabase/tests/audit_regressions.sql"
 "${PSQL[@]}" -d "$DB" -c "TRUNCATE public.rate_events"
 python3 supabase/tests/palier4_invitation_permissions.py
+
+echo "Applying v2 core migrations 27 and 28"
+"${PSQL[@]}" -d "$DB" -f "supabase/27_v2_coeur.sql"
+"${PSQL[@]}" -d "$DB" -f "supabase/28_cartes_v2.sql"
+
+echo "Running v2 core recipe"
+"${PSQL[@]}" -d "$DB" -f "supabase/tests/v2_coeur.sql"
+
+echo "Rechecking earlier recipes after migrations 27 and 28"
+"${PSQL[@]}" -d "$DB" -f "supabase/tests/v2_securite.sql"
+"${PSQL[@]}" -d "$DB" -f "supabase/tests/audit_regressions.sql"
+"${PSQL[@]}" -d "$DB" -c "TRUNCATE public.rate_events"
+python3 supabase/tests/palier4_invitation_permissions.py
