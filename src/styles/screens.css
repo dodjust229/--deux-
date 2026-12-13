@@ -2388,3 +2388,15 @@
 .panic-cover__title { font-size: 1.6rem; font-weight: 700; margin: 0 0 16px; }
 .panic-cover ul { margin: 0; padding-left: 20px; line-height: 2; }
 html.panic-on body { overflow: hidden; }
+
+/* v2 · pages légales */
+.legal-sheet { display: grid; gap: .8rem; max-height: 86vh; overflow: auto; }
+.legal-sheet__tabs { display: flex; gap: .4rem; flex-wrap: wrap; }
+.legal-sheet__tabs button { border-radius: 999px; padding: .35rem .8rem; border: 1px solid rgb(255 255 255 / .18); background: transparent; color: inherit; font-size: .8rem; }
+.legal-sheet__tabs button.is-on { background: rgb(255 255 255 / .14); }
+.legal-sheet__body h3 { font-size: 1rem; margin: 1.1rem 0 .4rem; }
+.legal-sheet__body p, .legal-sheet__body li { line-height: 1.55; font-size: .92rem; }
+.legal-sheet__body ul { padding-left: 1.1rem; margin: .3rem 0; }
+.footer__links { display: flex; gap: .8rem; flex-wrap: wrap; }
+.footer__links button { background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; font-size: inherit; opacity: .8; }
+.entree-v2__legal { background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; font-size: .8rem; opacity: .8; justify-self: start; }

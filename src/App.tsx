@@ -54,6 +54,7 @@ import { EntreeV2, type EntreeV2Values } from "./screens/EntreeV2";
 import { LobbyV2 } from "./screens/LobbyV2";
 import { PassSheet } from "./screens/PassSheet";
 import { PanicCover } from "./components/PanicCover";
+import { Legal, type LegalPage } from "./screens/Legal";
 import { PALIERS, isV2Card, palierOf, personalize, type V2Profile } from "./lib/v2";
 import { Lobby } from "./screens/Lobby";
 import { Game } from "./screens/Game";
@@ -142,6 +143,7 @@ export default function App() {
   const [settingsOpen, setSettingsOpen] = useState(() => import.meta.env.DEV && new URLSearchParams(location.search).has("reglages"));
   const [safeOpen, setSafeOpen] = useState(false);
   const [v2Profile, setV2ProfileState] = useState<V2Profile | null>(null);
+  const [legalPage, setLegalPage] = useState<LegalPage | null>(null);
   const [passOpen, setPassOpen] = useState(() => new URLSearchParams(location.search).get("paiement") === "retour");
   const [customDeck, setCustomDeck] = useState<string[]>([]);
   const [customError, setCustomError] = useState("");
@@ -669,6 +671,7 @@ export default function App() {
         ) : (entry?.gameMode ?? "couple") === "couple" ? (
           <EntreeV2
             mode={entry?.mode ?? "create"}
+            onOpenRules={() => setLegalPage("age")}
             initialCode={entry?.code ?? ""}
             busy={busy}
             error={error}
@@ -846,8 +849,14 @@ export default function App() {
 
       <footer className="footer">
         <span>QSPICY · un espace pour se parler vraiment</span>
-        <span>Consentement · Respect · Complicité</span>
+        <span className="footer__links">
+          <button type="button" onClick={() => setLegalPage("age")}>18+ et consentement</button>
+          <button type="button" onClick={() => setLegalPage("confidentialite")}>Confidentialité</button>
+          <button type="button" onClick={() => setLegalPage("conditions")}>Conditions</button>
+        </span>
       </footer>
+
+      <Legal page={legalPage} onChange={setLegalPage} onClose={() => setLegalPage(null)} />
 
 
       {identity && <PanicCover />}

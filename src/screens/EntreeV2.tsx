@@ -16,6 +16,7 @@ interface Props {
   error: string;
   onBack: () => void;
   onSubmit: (values: EntreeV2Values) => void;
+  onOpenRules?: () => void;
 }
 
 const PRONOUNS: { value: Pronoun; label: string }[] = [
@@ -23,7 +24,7 @@ const PRONOUNS: { value: Pronoun; label: string }[] = [
 ];
 
 /** Écran d'entrée unique (cahier des charges v2) : tout se règle ici, une seule fois. */
-export function EntreeV2({ mode, initialCode, busy, error, onBack, onSubmit }: Props) {
+export function EntreeV2({ mode, initialCode, busy, error, onBack, onSubmit, onOpenRules }: Props) {
   const [code, setCode] = useState(initialCode);
   const [nickname, setNickname] = useState("");
   const [pronoun, setPronoun] = useState<Pronoun | null>(null);
@@ -125,6 +126,7 @@ export function EntreeV2({ mode, initialCode, busy, error, onBack, onSubmit }: P
           <input type="checkbox" checked={adult} onChange={(e) => setAdult(e.target.checked)} data-testid="adult" />
           <span>J'ai 18 ans ou plus et je joue de mon plein gré. Je peux passer, redescendre ou quitter à tout moment.</span>
         </label>
+        {onOpenRules && <button type="button" className="entree-v2__legal" onClick={onOpenRules}>Lire les règles 18+, la confidentialité et les conditions</button>}
 
         {(localError || error) && <p className="form-error" role="alert">{localError || error}</p>}
 
