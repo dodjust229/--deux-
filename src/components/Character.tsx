@@ -27,7 +27,7 @@ const STATE_LABEL: Record<CharacterState, string> = {
 };
 
 /**
- * Personnage illustré en SVG : deux identités complémentaires (« Tao » et « Naya »),
+ * Personnage illustré en SVG : deux silhouettes (A et B), sans nom imposé : le joueur garde son pseudo,
  * expressions et gestes pilotés par l'état réel de la partie.
  */
 export function Character({
@@ -41,7 +41,7 @@ export function Character({
 }: CharacterProps) {
   const isTao = persona === "masculin";
   const id = isTao ? "tao" : "naya";
-  const label = `${isTao ? "Tao" : "Naya"}${name ? `, ${name}` : ""}, ${STATE_LABEL[state]}`;
+  const label = `${name || "Avatar"}, ${STATE_LABEL[state]}`;
 
   return (
     <div
@@ -155,7 +155,7 @@ export function Character({
   );
 }
 
-export const PERSONA_NAME: Record<Persona, string> = { masculin: "Tao", feminin: "Naya" };
+export const PERSONA_NAME: Record<Persona, string> = { masculin: "Avatar A", feminin: "Avatar B" };
 export const PERSONA_TRAIT: Record<Persona, string> = {
   masculin: "Voix posée, regard qui s'allume.",
   feminin: "Sourire malicieux, franc-parler."

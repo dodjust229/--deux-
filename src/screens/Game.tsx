@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import type { CSSProperties } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import { Icon } from "../components/Icon";
 import { Stage } from "../components/Stage";
 import type { StagePlayer } from "../components/Stage";
@@ -32,8 +32,11 @@ interface GameProps {
   onNext: () => void;
   onResume: () => void;
   onSafe: () => void;
-  onOpenGuide: () => void;
+  onOpenGuide?: () => void;
   lang: Lang;
+  /** v2 : barre « On reste là / On redescend » et nom du palier de la carte. */
+  climb?: ReactNode;
+  palierLabel?: string;
 }
 
 function AnswerBody({
@@ -105,7 +108,9 @@ export function Game({
   onResume,
   onSafe,
   onOpenGuide,
-  lang
+  lang,
+  climb,
+  palierLabel
 }: GameProps) {
   const [curtain, setCurtain] = useState<1 | 2 | 3 | 4 | null>(null);
   const [selectedMoment, setSelectedMoment] = useState<string | null>(null);
@@ -162,24 +167,34 @@ export function Game({
           <button className="safe-button" type="button" onClick={onSafe}>
             SAFE
           </button>
-          <button className="icon-button" type="button" data-testid="open-guide" onClick={onOpenGuide} aria-label={lang === "en" ? "Open the guide" : "Guide d'utilisation"}>
-            <Icon name="info" />
-          </button>
+          {onOpenGuide && (
+            <button className="icon-button" type="button" data-testid="open-guide" onClick={onOpenGuide} aria-label="Guide d'utilisation">
+              <Icon name="info" />
+            </button>
+          )}
           <button className="icon-button" type="button" data-testid="open-settings" onClick={onOpenSettings} aria-label={lang === "en" ? "Settings and pause" : "Réglages et pause"}>
             <Icon name="settings" />
           </button>
         </div>
       </header>
 
+      {climb}
+
       <Stage scene={scene} me={me} other={other} size={215} />
 
       <section className="prompt" key={interaction.id} data-level={sessionLevel} aria-labelledby="prompt-title">
         <div className="prompt__meta">
-          <span className={`tag tag--${interaction.category}`}>{categoryLabels[interaction.category]}</span>
+          {palierLabel ? (
+            <span className={`tag tag--level tag--palier-${interaction.intensity}`}>{palierLabel}</span>
+          ) : (
+            <span className={`tag tag--${interaction.category}`}>{categoryLabels[interaction.category]}</span>
+          )}
           <span className="tag tag--ghost">{kindLabels[interaction.kind]}</span>
-          <span className="tag tag--level">
-            {intensityLabels[interaction.intensity]} <InfoTip tip="levels" lang={lang} />
-          </span>
+          {!palierLabel && (
+            <span className="tag tag--level">
+              {intensityLabels[interaction.intensity]} <InfoTip tip="levels" lang={lang} />
+            </span>
+          )}
         </div>
         <h1 id="prompt-title">{interaction.title}</h1>
         <p className="prompt__text">{interaction.prompt}</p>

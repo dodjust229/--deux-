@@ -11,14 +11,11 @@ import type { Category, DuoPermissions, DuoSnapshot, Interaction } from "../type
 const CATEGORIES: Category[] = ["decouverte", "complicite", "profondeur", "seduction", "audacieux"];
 const duoName = (n: number) => (n === 1 ? "Duo A" : "Duo B");
 
-/** Tao et Naya animent le salon : présents, silencieux, jamais interactifs. */
+/** Bandeau du salon : plus de personnages imposés (cahier des charges v2), seulement la consigne. */
 function Hosts({ note }: { note: string }) {
   return (
     <div className="duo-hosts">
-      <Character persona="masculin" state="listening" size={92} />
-      <Character persona="feminin" state="amused" size={92} />
       <p>
-        <strong>Tao et Naya</strong>
         <small>{note}</small>
       </p>
     </div>

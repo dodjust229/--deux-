@@ -2,6 +2,7 @@ import { supabase } from "./supabase";
 import type { Snapshot, Category, DuoSnapshot } from "./types";
 import { interactions } from "./content";
 import { applyServerOptions } from "./lib/snapshot-options";
+import { v2Interaction, type V2Profile } from "./lib/v2";
 
 function client() { if (!supabase) throw new Error("Le serveur n'est pas encore configuré. Consulte INSTALLATION.md."); return supabase; }
 async function rpc<T>(name: string, args: Record<string, unknown>): Promise<T> {
@@ -17,7 +18,7 @@ export const setRoomKind = (r: string, t: string, kind: "couple" | "custom" | "d
   rpc<boolean>("set_room_kind", { p_room_id: r, p_player_token: t, p_room_kind: kind });
 export async function getSnapshot(roomId: string, token: string): Promise<Snapshot> {
   const raw = await rpc<Omit<Snapshot, "interaction">>("get_room_snapshot", { p_room_id: roomId, p_player_token: token });
-  return { ...raw, interaction: applyServerOptions(interactions.find(i => i.id === raw.interaction_id) ?? null, raw.interaction_options) };
+  return { ...raw, interaction: applyServerOptions(v2Interaction(raw.interaction_id) ?? interactions.find(i => i.id === raw.interaction_id) ?? null, raw.interaction_options) };
 }
 export const setAdultConsent = (r: string, t: string, v: boolean) => rpc<boolean>("set_adult_consent", { p_room_id: r, p_player_token: t, p_value: v });
 export const setPlayerCategories = (r: string, t: string, categories: Category[]) => rpc<boolean>("set_player_categories", { p_room_id: r, p_player_token: t, p_categories: categories });
@@ -118,3 +119,11 @@ export async function cleanupExpiredRoomPhotos(): Promise<void> {
     cache: "no-store",
   });
 }
+
+/* ---------- QSPICY v2 · À Deux (supabase/27_v2_coeur.sql) ---------- */
+export const setV2Profile = (r: string, t: string, p: { pronoun: string; relation: string; maxPalier: number; passeCommun: boolean }) =>
+  rpc<boolean>("set_v2_profile", { p_room_id: r, p_player_token: t, p_pronoun: p.pronoun, p_relation: p.relation, p_max_palier: p.maxPalier, p_passe_commun: p.passeCommun });
+export const getV2Profile = (r: string, t: string) => rpc<V2Profile>("get_v2_profile", { p_room_id: r, p_player_token: t });
+export const startV2Game = (r: string, t: string) => rpc<boolean>("start_v2_game", { p_room_id: r, p_player_token: t });
+export const v2Climb = (r: string, t: string, action: "rester" | "redescendre") =>
+  rpc<{ palier: number; total: number }>("v2_climb", { p_room_id: r, p_player_token: t, p_action: action });

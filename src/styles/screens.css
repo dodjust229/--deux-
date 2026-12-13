@@ -2308,3 +2308,30 @@
   justify-content: flex-end;
   flex-wrap: wrap;
 }
+
+/* ---------- QSPICY v2 · écran d'entrée unique ---------- */
+.entree-v2 .chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.entree-v2 .chip {
+  border: 1px solid color-mix(in srgb, currentColor 25%, transparent); border-radius: 999px;
+  padding: .55rem 1.1rem; background: transparent; color: inherit; font: inherit; cursor: pointer;
+  transition: transform .18s ease, background .18s ease, border-color .18s ease;
+}
+.entree-v2 .chip.is-on { background: var(--accent, #c2185b); border-color: transparent; color: #fff; transform: scale(1.04); }
+.entree-v2 .paliers { display: grid; gap: .45rem; }
+.entree-v2 .palier {
+  display: grid; text-align: left; gap: .1rem; padding: .7rem .9rem; border-radius: 14px; cursor: pointer;
+  border: 1px solid color-mix(in srgb, currentColor 18%, transparent); background: transparent; color: inherit; font: inherit;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.entree-v2 .palier.is-on { box-shadow: 0 0 0 2px var(--accent, #c2185b); transform: translateY(-1px); }
+.entree-v2 .palier--4.is-on, .entree-v2 .palier--5.is-on { box-shadow: 0 0 0 2px #ff3d3d; }
+.entree-v2 .check { display: flex; gap: .6rem; align-items: flex-start; margin: .8rem 0; line-height: 1.4; }
+.entree-v2 .check input { margin-top: .25rem; width: 1.1rem; height: 1.1rem; accent-color: var(--accent, #c2185b); }
+.entree-v2 fieldset { border: 0; padding: 0; margin: 1rem 0 0; }
+.entree-v2 legend { font-weight: 600; margin-bottom: .45rem; }
+.climb-bar { display: flex; gap: .5rem; justify-content: center; align-items: center; flex-wrap: wrap; margin: .6rem auto 0; max-width: 640px; }
+.climb-bar__palier { font-weight: 700; letter-spacing: .02em; padding: .35rem .8rem; border-radius: 999px; background: color-mix(in srgb, var(--accent, #c2185b) 22%, transparent); }
+.climb-bar button { border-radius: 999px; padding: .4rem .9rem; }
+.lobby-v2 { max-width: 560px; margin: 0 auto; display: grid; gap: 1rem; }
+.lobby-v2__players { display: flex; justify-content: center; gap: 1.5rem; }
+.lobby-v2__player { display: grid; justify-items: center; gap: .3rem; }
