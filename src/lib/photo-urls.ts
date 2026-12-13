@@ -5,8 +5,8 @@
 export type SignedItem = { id: string; signed_url: string };
 export type UrlCache = Map<string, { url: string; at: number }>;
 
-/** Liens signés valables 300 s côté serveur : on les réutilise 240 s au plus. */
-export const SIGNED_URL_REUSE_MS = 240_000;
+/** Liens signés valables 30 s côté serveur : on les réutilise 20 s au plus. */
+export const SIGNED_URL_REUSE_MS = 20_000;
 
 export function reuseSignedUrls<T extends SignedItem>(
   items: T[],

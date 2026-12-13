@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { deleteRoomPhoto, getRoomPhotos, uploadRoomPhoto, type RoomPhotoState } from "../api";
+import { deleteRoomPhoto, getRoomPhotos, markRoomPhotoViewed, uploadRoomPhoto, type RoomPhoto, type RoomPhotoState } from "../api";
 import { Icon } from "./Icon";
 import { reuseSignedUrls, type UrlCache } from "../lib/photo-urls";
 
@@ -65,6 +65,84 @@ async function preparePhoto(file: File): Promise<Blob> {
   }
 }
 
+/** Heure courte pour le filigrane. */
+const clock = () => new Date().toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
+
+type ProtectedProps = {
+  photo: RoomPhoto;
+  mine: boolean;
+  senderName: string;
+  viewerName: string;
+  hidden: boolean;
+  onOpenOnce: () => Promise<number | null>;
+};
+
+/**
+ * Photo floutée tant qu'on n'appuie pas dessus. Pas de lien, pas de menu, pas de glisser.
+ * Filigrane avec le pseudo de la personne qui regarde et l'heure.
+ * En vue unique, le premier appui lance le compte à rebours ; ensuite la photo disparaît.
+ */
+function ProtectedPhoto({ photo, mine, senderName, viewerName, hidden, onOpenOnce }: ProtectedProps) {
+  const unique = photo.view_mode === "unique";
+  const [pressing, setPressing] = useState(false);
+  const [left, setLeft] = useState<number | null>(null);
+  const [gone, setGone] = useState(false);
+  const startedRef = useRef(false);
+
+  useEffect(() => {
+    if (!unique || mine || !photo.viewed_at || startedRef.current) return;
+    const end = Date.parse(photo.viewed_at) + (photo.view_seconds ?? 10) * 1000;
+    if (end <= Date.now()) setGone(true);
+  }, [unique, mine, photo.viewed_at, photo.view_seconds]);
+
+  useEffect(() => {
+    if (left === null) return;
+    if (left <= 0) { setGone(true); setPressing(false); return; }
+    const timer = window.setTimeout(() => setLeft((value) => (value ?? 1) - 1), 1000);
+    return () => window.clearTimeout(timer);
+  }, [left]);
+
+  const press = async () => {
+    if (gone) return;
+    setPressing(true);
+    if (unique && !mine && !startedRef.current) {
+      startedRef.current = true;
+      const seconds = await onOpenOnce().catch(() => null);
+      setLeft(seconds ?? photo.view_seconds ?? 10);
+    }
+  };
+  const release = () => setPressing(false);
+  const visible = pressing && !hidden && !gone;
+
+  if (gone) {
+    return <figure className="photo-protect photo-protect--gone"><div className="photo-protect__frame"><span>Photo vue · supprimée</span></div>
+      <figcaption><span>{senderName}</span></figcaption></figure>;
+  }
+  return (
+    <figure className="photo-protect">
+      <div
+        className={`photo-protect__frame${visible ? " is-open" : ""}`}
+        onPointerDown={(event) => { event.preventDefault(); void press(); }}
+        onPointerUp={release}
+        onPointerLeave={release}
+        onPointerCancel={release}
+        onContextMenu={(event) => event.preventDefault()}
+        role="button"
+        tabIndex={0}
+        aria-label={visible ? "Photo affichée, relâche pour la cacher" : "Maintiens appuyé pour voir la photo"}
+        onKeyDown={(event) => { if (event.key === " " || event.key === "Enter") { event.preventDefault(); void press(); } }}
+        onKeyUp={release}
+      >
+        <img src={photo.signed_url} alt="" draggable={false} loading="lazy" />
+        {visible && <span className="photo-protect__mark" aria-hidden="true">{`${viewerName} · ${clock()} · `.repeat(6)}</span>}
+        {!visible && <span className="photo-protect__hint">{unique ? `Vue unique · ${photo.view_seconds ?? 10} s` : "Maintiens pour voir"}</span>}
+        {visible && left !== null && <span className="photo-protect__count">{left}</span>}
+      </div>
+      <figcaption><span>{senderName}</span>{unique && <small>vue unique</small>}</figcaption>
+    </figure>
+  );
+}
+
 export function PhotoShare({ roomId, token, myPlayerId, mode, lang = "fr", onPermissionChange }: Props) {
   const en = lang === "en";
   const [state, setState] = useState<RoomPhotoState | null>(null);
@@ -74,6 +152,21 @@ export function PhotoShare({ roomId, token, myPlayerId, mode, lang = "fr", onPer
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const inputRef = useRef<HTMLInputElement>(null);
+  const [view, setView] = useState<"normal" | "10" | "30">("normal");
+  const [hidden, setHidden] = useState(false);
+
+  // Tout se floute dès que l'app passe en arrière-plan ou perd le focus.
+  useEffect(() => {
+    const sync = () => setHidden(document.visibilityState !== "visible" || !document.hasFocus());
+    document.addEventListener("visibilitychange", sync);
+    window.addEventListener("blur", sync);
+    window.addEventListener("focus", sync);
+    return () => {
+      document.removeEventListener("visibilitychange", sync);
+      window.removeEventListener("blur", sync);
+      window.removeEventListener("focus", sync);
+    };
+  }, []);
 
   const urlCache = useRef<UrlCache>(new Map());
   const withStableUrls = (next: RoomPhotoState): RoomPhotoState =>
@@ -139,7 +232,8 @@ export function PhotoShare({ roomId, token, myPlayerId, mode, lang = "fr", onPer
     setError("");
     try {
       const photo = await preparePhoto(selected);
-      await uploadRoomPhoto(roomId, token, scope, photo);
+      const once = view !== "normal" && scope !== "group";
+      await uploadRoomPhoto(roomId, token, scope, photo, once ? { mode: "unique", seconds: view === "30" ? 30 : 10 } : { mode: "normal" });
       setSelected(null);
       await refresh();
     } catch (caught) {
@@ -190,6 +284,15 @@ export function PhotoShare({ roomId, token, myPlayerId, mode, lang = "fr", onPer
         </label>
       )}
 
+      <label className="field photo-share__scope">
+        <span>Affichage chez l'autre</span>
+        <select value={view} onChange={(event) => setView(event.target.value as "normal" | "10" | "30")} disabled={busy || scope === "group"}>
+          <option value="normal">Normal · jusqu'à la fin de la partie</option>
+          <option value="10">Vue unique · 10 secondes</option>
+          <option value="30">Vue unique · 30 secondes</option>
+        </select>
+      </label>
+
       <div className="photo-share__send">
         <input ref={inputRef} className="photo-share__file" type="file" accept="image/*" onChange={(event) => choose(event.target.files?.[0])} />
         <button className="secondary" type="button" onClick={() => inputRef.current?.click()} disabled={busy}>
@@ -216,20 +319,22 @@ export function PhotoShare({ roomId, token, myPlayerId, mode, lang = "fr", onPer
           const sender = state?.players.find((p) => p.id === photo.sender_player_id);
           const mine = photo.sender_player_id === myPlayerId;
           return (
-            <figure key={photo.id}>
-              <a href={photo.signed_url} target="_blank" rel="noreferrer">
-                <img src={photo.signed_url} alt={en ? `Photo shared by ${sender?.nickname ?? "a player"}` : `Photo partagée par ${sender?.nickname ?? "un joueur"}`} loading="lazy" />
-              </a>
-              <figcaption>
-                <span>{mine ? (en ? "Sent by you" : "Envoyée par toi") : sender?.nickname ?? (en ? "Player" : "Joueur")}</span>
-                {mine && <button type="button" className="photo-share__delete" onClick={() => void remove(photo.id)} disabled={busy} aria-label="Supprimer cette photo"><Icon name="close" size={14} /></button>}
-              </figcaption>
-            </figure>
+            <div key={photo.id} className="photo-share__item">
+              <ProtectedPhoto
+                photo={photo}
+                mine={mine}
+                hidden={hidden}
+                senderName={mine ? "Envoyée par toi" : sender?.nickname ?? "Joueur"}
+                viewerName={myPlayer?.nickname ?? "QSpicy"}
+                onOpenOnce={async () => (await markRoomPhotoViewed(roomId, token, photo.id)).seconds}
+              />
+              {mine && <button type="button" className="photo-share__delete" onClick={() => void remove(photo.id)} disabled={busy} aria-label="Supprimer cette photo"><Icon name="close" size={14} /></button>}
+            </div>
           );
         })}
         {state && state.items.length === 0 && <p className="muted small">{en ? "No shared photos yet." : "Aucune photo partagée pour le moment."}</p>}
       </div>
-      <p className="muted small">{en ? "Photos stay private, expire after 6 hours and are cleaned up when the game ends or someone leaves. If all browsers close unexpectedly, physical cleanup runs the next time QSPICY opens. Screenshots are still possible on the recipient’s device." : "Les photos restent privées, expirent après 6 heures et sont nettoyées à la fin de la partie ou au départ. Si tous les navigateurs se ferment brutalement, le nettoyage physique est déclenché à la prochaine ouverture de QSPICY. Une capture d'écran reste toujours possible sur l'appareil du destinataire."}</p>
+      <p className="muted small">{en ? "Photos stay private, expire after 6 hours and are cleaned up when the game ends or someone leaves. If all browsers close unexpectedly, physical cleanup runs the next time QSPICY opens. Screenshots are still possible on the recipient’s device." : "Les photos restent floutées tant qu'on ne maintient pas le doigt dessus, portent le pseudo de la personne qui regarde et se floutent dès que l'app passe en arrière-plan. Une photo en vue unique est supprimée du serveur après la vue ; les autres sont supprimées à la fin de la partie, au départ, et au plus tard après 6 heures. Une capture d'écran ou une photo d'écran reste possible sur l'appareil de l'autre : n'envoie que ce que tu acceptes de voir circuler."}</p>
     </details>
   );
 }

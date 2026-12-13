@@ -66,6 +66,9 @@ export type RoomPhoto = {
   created_at: string;
   expires_at: string;
   signed_url: string;
+  view_mode?: "normal" | "unique";
+  view_seconds?: 10 | 30 | null;
+  viewed_at?: string | null;
 };
 export type RoomPhotoState = {
   my_receive_media: boolean;
@@ -94,12 +97,16 @@ async function photoRequest<T>(roomId: string, token: string, action: string, in
   return payload as T;
 }
 export const getRoomPhotos = (r: string, t: string) => photoRequest<RoomPhotoState>(r, t, "list");
-export const uploadRoomPhoto = (r: string, t: string, scope: "partner" | "duo" | "group", file: Blob) =>
+export type PhotoView = { mode: "normal" } | { mode: "unique"; seconds: 10 | 30 };
+export const uploadRoomPhoto = (r: string, t: string, scope: "partner" | "duo" | "group", file: Blob, view: PhotoView = { mode: "normal" }) =>
   photoRequest<{ photo: { id: string } }>(r, t, "upload", {
     method: "POST",
     headers: { "Content-Type": file.type },
     body: file,
-  }, `&scope=${encodeURIComponent(scope)}`);
+  }, `&scope=${encodeURIComponent(scope)}${view.mode === "unique" ? `&view=unique&seconds=${view.seconds}` : ""}`);
+/** Vue unique : démarre le compte à rebours côté serveur (une seule fois). */
+export const markRoomPhotoViewed = (r: string, t: string, id: string) =>
+  photoRequest<{ started: boolean; seconds: number | null }>(r, t, "viewed", { method: "POST" }, `&media_id=${encodeURIComponent(id)}`);
 export const deleteRoomPhoto = (r: string, t: string, id: string) =>
   photoRequest<{ deleted: boolean }>(r, t, "delete", { method: "DELETE" }, `&media_id=${encodeURIComponent(id)}`);
 export const setRoomMediaPermission = (r: string, t: string, allow: boolean) =>

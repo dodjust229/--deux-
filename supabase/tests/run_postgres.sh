@@ -287,3 +287,5 @@ SQL
 echo "Applying v2 payment migration 29"
 "${PSQL[@]}" -d "$DB" -f "supabase/29_v2_paiement.sql"
 "${PSQL[@]}" -d "$DB" -f "supabase/tests/v2_paiement.sql"
+"${PSQL[@]}" -d "$DB" -f "supabase/30_v2_photos_protegees.sql"
+"${PSQL[@]}" -d "$DB" -f "supabase/tests/v2_photos.sql"

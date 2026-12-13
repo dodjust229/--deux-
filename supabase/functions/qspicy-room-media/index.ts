@@ -72,6 +72,24 @@ function errorMessage(error: unknown) {
   return message.length > 220 ? "Opération impossible. Vérifie les autorisations et réessaie." : message;
 }
 
+const LINK_SECONDS = 30;
+
+async function sha256Hex(value: string): Promise<string> {
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(value));
+  return Array.from(new Uint8Array(digest)).map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+// Vue unique : supprime les photos déjà ouvertes dont le temps de vue est écoulé.
+async function purgeViewedOnce(admin: any) {
+  const { data } = await admin.from("room_media").select("id,object_path,viewed_at,view_seconds")
+    .eq("view_mode", "unique").not("viewed_at", "is", null);
+  const done = (data ?? []).filter((row: { viewed_at: string; view_seconds: number }) =>
+    Date.parse(row.viewed_at) + (row.view_seconds ?? 10) * 1000 + 2000 < Date.now());
+  if (!done.length) return;
+  const { error } = await admin.storage.from(BUCKET).remove(done.map((row: { object_path: string }) => row.object_path));
+  if (!error) await admin.from("room_media").delete().in("id", done.map((row: { id: string }) => row.id));
+}
+
 Deno.serve(async (req: Request) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: cors(req) });
   const url = Deno.env.get("SUPABASE_URL");
@@ -135,6 +153,12 @@ Deno.serve(async (req: Request) => {
         await admin.storage.from(BUCKET).remove([path]);
         return json(req, 403, { error: errorMessage(registerError) });
       }
+      const viewParam = new URL(req.url).searchParams.get("view");
+      const seconds = Number(new URL(req.url).searchParams.get("seconds"));
+      const registeredId = (registered as { id?: string })?.id;
+      if (viewParam === "unique" && scope !== "group" && registeredId) {
+        await admin.from("room_media").update({ view_mode: "unique", view_seconds: seconds === 30 ? 30 : 10 }).eq("id", registeredId);
+      }
       return json(req, 201, { photo: registered });
     }
 
@@ -142,11 +166,23 @@ Deno.serve(async (req: Request) => {
       const { data, error } = await admin.rpc("qspicy_media_list", { p_room_id: roomId, p_player_token: token });
       if (error || !data) return json(req, 403, { error: errorMessage(error) });
 
+      await purgeViewedOnce(admin);
       const rows = Array.isArray(data.items) ? data.items : [];
+      const ids = rows.map((row: { id: string }) => row.id);
+      const { data: states } = ids.length
+        ? await admin.from("room_media").select("id,view_mode,view_seconds,viewed_at").in("id", ids)
+        : { data: [] };
+      const stateById = new Map((states ?? []).map((row: { id: string }) => [row.id, row]));
       const items = [];
       for (const row of rows) {
-        const { data: signed, error: signError } = await admin.storage.from(BUCKET).createSignedUrl(row.object_path, 300);
-        if (!signError && signed?.signedUrl) items.push({ ...row, signed_url: signed.signedUrl });
+        const state = stateById.get(row.id) as { view_mode?: string; view_seconds?: number; viewed_at?: string | null } | undefined;
+        if (!state) continue; // supprimée entre-temps
+        const { object_path: _hidden, ...publicRow } = row;
+        const { data: signed, error: signError } = await admin.storage.from(BUCKET).createSignedUrl(row.object_path, LINK_SECONDS);
+        if (!signError && signed?.signedUrl) items.push({
+          ...publicRow, signed_url: signed.signedUrl,
+          view_mode: state.view_mode ?? "normal", view_seconds: state.view_seconds ?? null, viewed_at: state.viewed_at ?? null,
+        });
       }
       const expiredQuery = await admin.from("room_media").select("id,object_path").lte("expires_at", new Date().toISOString());
       if (expiredQuery.data?.length) {
@@ -177,6 +213,20 @@ Deno.serve(async (req: Request) => {
         await admin.from("room_media").delete().eq("room_id", roomId);
       }
       return json(req, 200, { cleaned: true });
+    }
+
+    if (req.method === "POST" && action === "viewed") {
+      const mediaId = new URL(req.url).searchParams.get("media_id");
+      if (!validUuid(mediaId)) return json(req, 400, { error: "Photo invalide." });
+      const { error: accessError } = await admin.rpc("qspicy_media_list", { p_room_id: roomId, p_player_token: token });
+      if (accessError) return json(req, 403, { error: errorMessage(accessError) });
+      const { data: me } = await admin.from("players").select("id").eq("room_id", roomId)
+        .eq("token_hash", await sha256Hex(token)).eq("status", "active").maybeSingle();
+      if (!me) return json(req, 403, { error: "Session introuvable." });
+      const { data: updated } = await admin.from("room_media").update({ viewed_at: new Date().toISOString() })
+        .eq("id", mediaId).eq("room_id", roomId).eq("view_mode", "unique").is("viewed_at", null)
+        .contains("recipient_player_ids", [me.id]).select("id,view_seconds").maybeSingle();
+      return json(req, 200, { started: Boolean(updated), seconds: updated?.view_seconds ?? null });
     }
 
     if (req.method === "DELETE" && action === "delete") {

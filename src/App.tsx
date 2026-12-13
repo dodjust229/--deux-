@@ -53,6 +53,7 @@ import { Enter } from "./screens/Enter";
 import { EntreeV2, type EntreeV2Values } from "./screens/EntreeV2";
 import { LobbyV2 } from "./screens/LobbyV2";
 import { PassSheet } from "./screens/PassSheet";
+import { PanicCover } from "./components/PanicCover";
 import { PALIERS, isV2Card, palierOf, personalize, type V2Profile } from "./lib/v2";
 import { Lobby } from "./screens/Lobby";
 import { Game } from "./screens/Game";
@@ -848,6 +849,8 @@ export default function App() {
         <span>Consentement · Respect · Complicité</span>
       </footer>
 
+
+      {identity && <PanicCover />}
 
       <PassSheet
         open={passOpen}
