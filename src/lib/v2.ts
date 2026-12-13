@@ -10,6 +10,8 @@ export interface V2Card {
 }
 export interface V2Profile {
   edition: "v1" | "v2";
+  /** Salon débloqué par le pass d'au moins un joueur (paliers 3 à 5). */
+  paid?: boolean;
   players: { id: string; pronoun: Pronoun | null; ready: boolean }[];
   relation: Relation | null;
   mine: { pronoun: Pronoun | null; relation: Relation | null; max_palier: number | null; passe_commun: boolean };

@@ -272,3 +272,18 @@ echo "Rechecking earlier recipes after migrations 27 and 28"
 "${PSQL[@]}" -d "$DB" -f "supabase/tests/audit_regressions.sql"
 "${PSQL[@]}" -d "$DB" -c "TRUNCATE public.rate_events"
 python3 supabase/tests/palier4_invitation_permissions.py
+
+echo "Preparing a minimal local auth stub (Supabase Auth is not available in this throwaway database)"
+"${PSQL[@]}" -d "$DB" <<'SQL'
+create schema if not exists auth;
+create table if not exists auth.users(id uuid primary key, email text, email_confirmed_at timestamptz);
+create or replace function auth.uid() returns uuid language sql stable as $f$
+  select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid $f$;
+create or replace function auth.jwt() returns jsonb language sql stable as $f$
+  select coalesce(nullif(current_setting('request.jwt.claims', true), ''), '{}')::jsonb $f$;
+grant usage on schema auth to anon, authenticated, service_role;
+SQL
+
+echo "Applying v2 payment migration 29"
+"${PSQL[@]}" -d "$DB" -f "supabase/29_v2_paiement.sql"
+"${PSQL[@]}" -d "$DB" -f "supabase/tests/v2_paiement.sql"

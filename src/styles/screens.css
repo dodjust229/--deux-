@@ -2335,3 +2335,15 @@
 .lobby-v2 { max-width: 560px; margin: 0 auto; display: grid; gap: 1rem; }
 .lobby-v2__players { display: flex; justify-content: center; gap: 1.5rem; }
 .lobby-v2__player { display: grid; justify-items: center; gap: .3rem; }
+
+/* ---------- QSPICY v2 · pass ---------- */
+.pass-sheet { display: grid; gap: .8rem; }
+.pass-sheet__login, .pass-sheet__plans { display: grid; gap: .6rem; }
+.pass-sheet__ok { display: grid; gap: .2rem; padding: .9rem 1rem; border-radius: 14px; background: color-mix(in srgb, #2ecc71 18%, transparent); }
+.pass-plans { display: grid; gap: .5rem; }
+.pass-plan { display: grid; grid-template-columns: 1fr auto; gap: .1rem .6rem; text-align: left; padding: .8rem 1rem; border-radius: 14px; cursor: pointer;
+  border: 1px solid color-mix(in srgb, currentColor 18%, transparent); background: transparent; color: inherit; font: inherit; }
+.pass-plan small { grid-column: 1 / -1; opacity: .75; }
+.pass-plan__price { font-weight: 700; }
+.pass-plan.is-on { box-shadow: 0 0 0 2px var(--accent, #c2185b); }
+.lobby-v2__lock { display: grid; gap: .4rem; padding: .9rem 1rem; border-radius: 14px; border: 1px dashed color-mix(in srgb, currentColor 30%, transparent); }

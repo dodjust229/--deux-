@@ -52,6 +52,7 @@ import { Preferences as PreferencesScreen } from "./screens/Preferences";
 import { Enter } from "./screens/Enter";
 import { EntreeV2, type EntreeV2Values } from "./screens/EntreeV2";
 import { LobbyV2 } from "./screens/LobbyV2";
+import { PassSheet } from "./screens/PassSheet";
 import { PALIERS, isV2Card, palierOf, personalize, type V2Profile } from "./lib/v2";
 import { Lobby } from "./screens/Lobby";
 import { Game } from "./screens/Game";
@@ -140,6 +141,7 @@ export default function App() {
   const [settingsOpen, setSettingsOpen] = useState(() => import.meta.env.DEV && new URLSearchParams(location.search).has("reglages"));
   const [safeOpen, setSafeOpen] = useState(false);
   const [v2Profile, setV2ProfileState] = useState<V2Profile | null>(null);
+  const [passOpen, setPassOpen] = useState(() => new URLSearchParams(location.search).get("paiement") === "retour");
   const [customDeck, setCustomDeck] = useState<string[]>([]);
   const [customError, setCustomError] = useState("");
   const [copied, setCopied] = useState(false);
@@ -728,6 +730,7 @@ export default function App() {
             onCopy={copyInvite}
             onLaunch={() => identity && void run(() => startV2Game(identity.roomId, identity.token))}
             onLeave={exitRoom}
+            onUnlock={() => setPassOpen(true)}
           />
         ) : (
           <Lobby
@@ -845,6 +848,13 @@ export default function App() {
         <span>Consentement · Respect · Complicité</span>
       </footer>
 
+
+      <PassSheet
+        open={passOpen}
+        onClose={() => setPassOpen(false)}
+        room={identity && identity.gameMode === "couple" ? { roomId: identity.roomId, token: identity.token } : null}
+        onLinked={() => identity && void getV2Profile(identity.roomId, identity.token).then(setV2ProfileState).catch(() => undefined)}
+      />
 
       <Safety
         open={safeOpen}

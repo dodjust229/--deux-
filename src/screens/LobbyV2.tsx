@@ -14,9 +14,10 @@ interface Props {
   onCopy: () => void;
   onLaunch: () => void;
   onLeave: () => void;
+  onUnlock: () => void;
 }
 
-export function LobbyV2({ me, other, profile, isHost, inviteUrl, copied, busy, onCopy, onLaunch, onLeave }: Props) {
+export function LobbyV2({ me, other, profile, isHost, inviteUrl, copied, busy, onCopy, onLaunch, onLeave, onUnlock }: Props) {
   const ready = (id?: string) => Boolean(id && profile?.players.find((p) => p.id === id)?.ready);
   const bothReady = Boolean(me && other && ready(me.id) && ready(other.id) && me.adult_consent && other.adult_consent);
   const relation = profile?.relation === "couple" ? "En couple" : profile?.relation === "pas_couple" ? "Pas en couple" : null;
@@ -45,6 +46,14 @@ export function LobbyV2({ me, other, profile, isHost, inviteUrl, copied, busy, o
           <button className="secondary full" type="button" onClick={onCopy}>
             <Icon name="link" /> {copied ? "Lien copié" : "Copier le lien"}
           </button>
+        </div>
+      )}
+
+      {profile && !profile.paid && (
+        <div className="lobby-v2__lock">
+          <strong>Gratuit jusqu'au palier 2 · Séduction</strong>
+          <small className="muted">Fantasmes, Défis et Extrême se débloquent avec un pass dès 300 FCFA. Un seul paie, vous jouez tous les deux.</small>
+          <button className="secondary full" type="button" data-testid="unlock" onClick={onUnlock}>Débloquer les paliers 3 à 5</button>
         </div>
       )}
 
