@@ -248,3 +248,14 @@ echo "Running post-migration audit regression recipe"
 echo "Rechecking invitation and multi-interest flows after migration 25"
 "${PSQL[@]}" -d "$DB" -c "TRUNCATE public.rate_events"
 python3 supabase/tests/palier4_invitation_permissions.py
+
+echo "Applying v2 security migration 26"
+"${PSQL[@]}" -d "$DB" -f "supabase/26_v2_securite.sql"
+
+echo "Running v2 security recipe"
+"${PSQL[@]}" -d "$DB" -f "supabase/tests/v2_securite.sql"
+
+echo "Rechecking audit regressions and invitation flows after migration 26"
+"${PSQL[@]}" -d "$DB" -f "supabase/tests/audit_regressions.sql"
+"${PSQL[@]}" -d "$DB" -c "TRUNCATE public.rate_events"
+python3 supabase/tests/palier4_invitation_permissions.py

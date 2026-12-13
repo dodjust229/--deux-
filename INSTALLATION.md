@@ -65,9 +65,8 @@ Parcours manuel à deux navigateurs : voir `TESTS_A_DEUX.md`.
 ## 6. Modifier puis déployer
 
 ```bash
-npm run pack:source    # régénère a-deux-source.tar.gz (obligatoire)
 git add -A && git commit
 ```
 
-Render reconstruit avec `tar -xzf a-deux-source.tar.gz && npm ci && npm run build`. Si
-l'archive n'est pas régénérée, le site déployé garde l'ancien code.
+Render reconstruit directement depuis les sources avec `npm ci && npm run build` (voir
+`render.yaml`). L'ancienne archive `a-deux-source.tar.gz` a été retirée.

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { deleteRoomPhoto, getRoomPhotos, uploadRoomPhoto, type RoomPhotoState } from "../api";
 import { Icon } from "./Icon";
+import { reuseSignedUrls, type UrlCache } from "../lib/photo-urls";
 
 type Props = {
   roomId: string;
@@ -74,10 +75,14 @@ export function PhotoShare({ roomId, token, myPlayerId, mode, lang = "fr", onPer
   const [error, setError] = useState("");
   const inputRef = useRef<HTMLInputElement>(null);
 
+  const urlCache = useRef<UrlCache>(new Map());
+  const withStableUrls = (next: RoomPhotoState): RoomPhotoState =>
+    ({ ...next, items: reuseSignedUrls(next.items, urlCache.current, Date.now()) });
+
   const refresh = async () => {
     try {
       const next = await getRoomPhotos(roomId, token);
-      setState(next);
+      setState(withStableUrls(next));
     } catch (caught) {
       setError(caught instanceof Error ? caught.message : "Impossible de charger les photos.");
     }
@@ -88,7 +93,7 @@ export function PhotoShare({ roomId, token, myPlayerId, mode, lang = "fr", onPer
     const load = async () => {
       try {
         const next = await getRoomPhotos(roomId, token);
-        if (alive) setState(next);
+        if (alive) setState(withStableUrls(next));
       } catch (caught) {
         if (alive) setError(caught instanceof Error ? caught.message : "Impossible de charger les photos.");
       }

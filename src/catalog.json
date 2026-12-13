@@ -337,7 +337,7 @@
     "category": "profondeur",
     "kind": "prediction",
     "title": "Ce qui me fait craquer chez toi",
-    "prompt": "🔎 Devine quel geste précis de mon corps te fait craquer quand on est au lit, puis dis-moi si tu joues avec exprès.",
+    "prompt": "🔎 Devine quel geste précis de mon corps pourrait te faire craquer si on se retrouvait seuls, puis dis-moi si tu l'as déjà remarqué.",
     "level": 3,
     "audience": "partner",
     "visibility": "partagee",
@@ -996,10 +996,10 @@
     "category": "profondeur",
     "kind": "secret",
     "title": "Où tu te sens libre de parler",
-    "prompt": "🕯️ Dans quel contexte te sentirais-tu le plus libre de me dire une envie sexuelle précise : dans le noir, après l'amour, par messages, ou en plein jour ? Choisis en secret.",
+    "prompt": "🕯️ Dans quel contexte te sentirais-tu le plus libre de me dire une envie sexuelle précise : dans le noir, collé·e contre moi, par messages, ou en plein jour ? Choisis en secret.",
     "options": [
       "Dans le noir, sans me voir",
-      "Juste après l'amour",
+      "Collé·e contre moi, à voix basse",
       "Par messages, à distance",
       "En plein jour, face à face"
     ],
@@ -1708,10 +1708,10 @@
     "title": "Le terrain à explorer",
     "prompt": "🗝️ Choisissez en secret le sujet sexuel que vous aimeriez aborder vraiment, sans détour.",
     "options": [
-      "Ce qui nous manque au lit",
+      "Ce qui me manque pour me lâcher",
       "Un fantasme qu'on n'a jamais dit",
       "Ce qu'on aimerait essayer à trois… ou pas du tout",
-      "Ce qu'on ne veut plus jamais faire"
+      "Ce que je ne veux jamais faire"
     ],
     "level": 3,
     "audience": "partner",
@@ -1734,7 +1734,7 @@
     "category": "profondeur",
     "kind": "prediction",
     "title": "Le besoin de sécurité",
-    "prompt": "🫶 Qu'est-ce qui te rassure le plus quand on essaie quelque chose de nouveau au lit ? Devine aussi ce qui me rassurerait.",
+    "prompt": "🫶 Qu'est-ce qui te rassurerait le plus si on essayait quelque chose de nouveau ensemble ? Devine aussi ce qui me rassurerait.",
     "level": 3,
     "audience": "partner",
     "visibility": "partagee",
