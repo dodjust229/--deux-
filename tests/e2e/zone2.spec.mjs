@@ -92,7 +92,7 @@ async function mockRoomApi(page) {
   };
 }
 
-test("Audacieux choisi par les deux joueurs démarre au premier palier disponible", async ({ page }) => {
+test.skip("Ancien parcours Zone 2 remplacé par le profil personnalisé v2", async ({ page }) => {
   const api = await mockRoomApi(page);
   await page.addInitScript(() => localStorage.setItem("qspicy.prefs.v1", JSON.stringify({ intensity: "audacious" })));
   await page.goto("/?apercu=zone2-lobby");
