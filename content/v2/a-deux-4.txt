@@ -1,61 +1,61 @@
 # Palier 4 · Défis (18+). Chaque défi se refuse sans se justifier.
 4|L|F||Le vocal interdit|Tu oses envoyer à {partenaire} un vocal de quinze secondes où tu décris ce que tu ressens en ce moment, sans filtre ?|
-4|L|F||Le strip-tease en mots|Tu acceptes de décrire à {partenaire}, vêtement par vêtement, comment tu te déshabillerais pour {lui} ?|
+4|L|F||Le strip-tease en mots|Tu oses décrire à {partenaire}, vêtement par vêtement, comment tu te déshabillerais pour {lui} ?|
 4|L|C||Le défi que tu acceptes|Ce soir, tu serais {prêt|prête|prêt·e} à relever…|Un vocal très chaud;Une description sans censure;Un ordre de l'autre pendant cinq minutes;Un aveu que je n'ai jamais fait
-4|L|F||L'ordre|Tu acceptes que {partenaire} te donne un ordre, un seul, que tu exécutes avant la prochaine carte ?|
-4|L|R||La surenchère|Le premier lance un défi à l'autre. Le second l'accepte seulement s'il peut en lancer un plus chaud en retour.|
+4|L|F||L'ordre|Tu oses laisser {partenaire} te donner un ordre, un seul, à exécuter avant la prochaine carte ?|
+4|L|R||La surenchère|Le premier lance un défi à l'autre. Le second le relève, puis en lance un plus chaud en retour.|
 4|L|F||Le mot interdit|Tu oses écrire à {partenaire} le mot le plus cru que tu aimerais entendre dans sa bouche ?|
 4|L|D||La limite du soir|Jusqu'où irais-tu ce soir si {partenaire} était à côté de toi ? Devine sa réponse.|
-4|L|F||La main qui guide|Tu acceptes de décrire à {partenaire} exactement où tu guiderais sa main si elle était sur toi, maintenant ?|
+4|L|F||La main qui guide|Tu oses décrire à {partenaire} exactement où tu guiderais sa main si elle était sur toi, maintenant ?|
 4|L|C||La punition douce|Si tu refuses le prochain défi, ta punition sera…|Un aveu honteux;Un compliment osé;Un vocal chuchoté;Une promesse pour la prochaine fois
 4|L|F||Les yeux fermés|Tu oses fermer les yeux trente secondes et dire à voix haute la première image de {partenaire} qui te vient ?|
-4|L|V||Le défi que tu n'oserais pas|Quel défi tu rêverais de lancer à {partenaire} sans jamais oser ? Lance-le maintenant, {il_elle} peut dire non.|
-4|L|F||La description lente|Tu acceptes de décrire à {partenaire}, très lentement, le premier baiser que tu {lui} donnerais dans le cou ?|
-4|L|R||Le contrat|Le premier propose une règle osée pour la suite de la partie. Le second accepte, refuse ou la modifie.|
+4|L|V||Le défi que tu n'oserais pas|Quel défi tu rêverais de lancer à {partenaire} sans jamais oser ? Lance-le maintenant.|
+4|L|F||La description lente|Tu oses décrire à {partenaire}, très lentement, le premier baiser que tu {lui} donnerais dans le cou ?|
+4|L|R||Le contrat|Le premier propose une règle osée pour la suite de la partie. Le second la valide ou la rend encore plus osée.|
 4|L|F||Le soupir|Tu oses envoyer à {partenaire} un vocal où tu ne dis rien… sauf un long soupir ?|
 4|L|C||La récompense|Si tu relèves le prochain défi, tu veux recevoir…|Un vocal rien que pour moi;Une confidence très intime;Un baiser promis;Le droit de poser n'importe quelle question
-4|L|F||L'aveu chronométré|Tu acceptes de répondre en cinq secondes : qu'est-ce que tu ferais à {partenaire} si vous étiez seul·e·s dans le noir ?|
+4|L|F||L'aveu chronométré|Tu oses répondre en cinq secondes : qu'est-ce que tu ferais à {partenaire} si vous étiez seul·e·s dans le noir ?|
 4|L|D||Celui qui ose le plus|Qui de vous deux ose le plus ce soir ? Devine la réponse de {partenaire}.|
 4|L|F||La photo suggestive|Si l'envoi de photos est activé, tu oses envoyer à {partenaire} une photo suggestive d'un détail de toi, visage caché ?|
 4|L|V||Le regret|Quel défi tu regretterais de ne pas avoir relevé ce soir ?|
 4|L|F||La phrase finale|Tu oses terminer cette phrase pour {partenaire} : « Ce soir, j'ai envie que tu… » ?|
-4|C|F||Le programme imposé|Tu acceptes que {partenaire} décide seul·e du programme de votre prochaine nuit, sans discussion ?|
+4|C|F||Le programme imposé|Tu oses laisser {partenaire} décider {@seul|seule|seul·e} du programme de votre prochaine nuit, sans discussion ?|
 4|C|F||Le massage décrit|Tu oses décrire à {partenaire} le massage que tu {lui} feras, en commençant par les épaules et en finissant où tu veux ?|
 4|C|C||Le défi de la semaine|Cette semaine, tu acceptes de…|Le ou la réveiller de façon coquine;Lui envoyer un message chaud chaque jour;Préparer une surprise sensuelle;Me laisser guider une soirée entière
-4|C|F||L'ordre pour la prochaine fois|Tu acceptes d'obéir à un ordre de {partenaire} la prochaine fois que vous serez seul·e·s, pendant dix minutes ?|
+4|C|F||L'ordre pour la prochaine fois|Tu oses obéir à un ordre de {partenaire} la prochaine fois que vous serez seul·e·s, pendant dix minutes ?|
 4|C|R||La liste de nuit|Le premier écrit trois choses à faire lors de votre prochaine nuit. Le second en barre une et en ajoute une plus osée.|
-4|C|F||La lingerie|Tu acceptes de porter pour {partenaire}, la prochaine fois, la tenue qu'{il_elle} va choisir maintenant ?|
+4|C|F||La lingerie|Tu oses porter pour {partenaire}, la prochaine fois, la tenue qu'{il_elle} va choisir maintenant ?|
 4|C|V||Le défi qu'on n'a jamais fait|Quel défi tu aimerais relever avec {partenaire} et que vous n'avez encore jamais tenté ?|
 4|C|F||Le vocal du soir|Tu oses envoyer à {partenaire}, ce soir avant de dormir, un vocal qui commence par « Si tu étais là… » ?|
 4|C|C||Où ça|Pour un défi un peu fou avec {partenaire}, tu choisis…|La voiture;La douche;Un balcon la nuit;Une chambre d'hôtel réservée sur un coup de tête
-4|C|F||Le mot de passe|Tu acceptes qu'à partir de ce soir, un mot choisi par {partenaire} veuille dire « j'ai envie de toi, maintenant » ?|
+4|C|F||Le mot de passe|Tu oses laisser {partenaire} choisir un mot qui voudra dire, à partir de ce soir, « j'ai envie de toi, maintenant » ?|
 4|C|D||Le défi qu'{il_elle} refuserait|Quel défi {partenaire} refuserait à coup sûr ? Devine, puis dis celui que toi tu refuserais.|
 4|C|F|*|Le souvenir rejoué|Tu oses proposer à {partenaire} de rejouer votre meilleur moment à deux, mais en plus osé ?
-4|C|F|*|Ce qu'{il_elle} adore|Tu acceptes de dire à {partenaire} précisément ce que tu sais qu'{il_elle} adore dans vos moments intimes ?
+4|C|F|*|Ce qu'{il_elle} adore|Tu oses dire à {partenaire} précisément ce que tu sais qu'{il_elle} adore dans vos moments intimes ?
 4|C|R|*|La nuit à refaire|Le premier cite une nuit ensemble qu'il aimerait revivre. Le second dit ce qu'il y changerait.
-4|C|F||La tenue au réveil|Tu acceptes de dormir, la prochaine fois, dans la tenue que {partenaire} choisira, ou sans ?|
+4|C|F||La tenue au réveil|Tu oses dormir, la prochaine fois, dans la tenue que {partenaire} choisira, ou sans ?|
 4|C|C||Le défi sans mots|Un défi sans un seul mot, ce serait…|Un regard qui dit tout;Une main qui guide;Un baiser qui ne s'arrête pas;Un déshabillage lent
 4|C|F||La confidence intime|Tu oses dire à {partenaire} ce que tu n'as encore jamais osé {lui} demander dans l'intimité ?|
 4|C|V||Le défi de la jalousie|Quel défi pourrait rendre {partenaire} {@jaloux|jalouse|jaloux·se}… dans le bon sens ?|
-4|C|F||Le rendez-vous secret|Tu acceptes d'organiser un rendez-vous secret à {partenaire}, dont {il_elle} ne connaîtra que l'heure ?|
+4|C|F||Le rendez-vous secret|Tu oses organiser un rendez-vous secret à {partenaire}, dont {il_elle} ne connaîtra que l'heure ?|
 4|C|D||Le niveau d'audace|Sur 10, ton audace avec {partenaire} ce soir ? Devine la sienne.|
 4|N|F||Le compliment brûlant|Tu oses dire à {partenaire} ce que tu trouves le plus sexy chez {lui}, sans rire ni te cacher ?|
-4|N|F||L'aveu sans retour|Tu acceptes d'avouer à {partenaire} si tu as déjà eu envie de l'embrasser, oui ou non, et quand ?|
+4|N|F||L'aveu sans retour|Tu oses avouer à {partenaire} si tu as déjà eu envie de l'embrasser, oui ou non, et quand ?|
 4|N|C||Ce que tu oserais|Avec {partenaire}, ce soir, tu oserais…|Un vrai baiser;Une nuit à parler collé·e·s;Un rendez-vous demain;Rien, mais j'y pense
 4|N|F||Le message à garder|Tu oses envoyer à {partenaire} un message qu'{il_elle} devra garder pour {lui}, et qui dit ce que tu penses vraiment de {lui} ?|
 4|N|R||Le pari osé|Le premier parie que l'autre n'osera pas un défi. Le second relève ou paie un gage.|
-4|N|F||La description|Tu acceptes de décrire à {partenaire} comment tu {le_la} séduirais si tu n'avais plus rien à perdre ?|
+4|N|F||La description|Tu oses décrire à {partenaire} comment tu {le_la} séduirais si tu n'avais plus rien à perdre ?|
 4|N|V||Le défi qui changerait tout|Quel défi, s'il était relevé ce soir, changerait tout entre vous ?|
 4|N|F||Le vocal troublant|Tu oses envoyer à {partenaire} un vocal où tu dis « tu me troubles », et rien d'autre ?|
 4|N|C||La suite|Après ce jeu, tu aimerais…|Qu'on se voie vite;Qu'on en reparle;Qu'on fasse comme si de rien n'était;Qu'on recommence
-4|N|F||Le rendez-vous|Tu acceptes de proposer à {partenaire} un vrai rendez-vous, avec une date, maintenant ?|
-4|N|D||Le défi refusé|Quel défi {partenaire} refuserait avec toi ? Devine, puis dis celui que toi tu refuserais avec {lui}.|
+4|N|F||Le rendez-vous|Tu oses proposer à {partenaire} un vrai rendez-vous, avec une date, maintenant ?|
+4|N|D||Le défi refusé|Quel défi {partenaire} n'oserait jamais avec toi ? Devine, puis lance ce défi à {partenaire}.|
 4|N|F||Le portrait|Tu oses décrire {partenaire} comme si tu {le_la} voyais pour la première fois dans une soirée, et qu'{il_elle} te plaisait ?|
-4|N|R||La règle du soir|Le premier propose une règle qui rapproche pour la suite de la partie. Le second dit oui ou non.|
-4|N|F||Le secret|Tu acceptes de confier à {partenaire} une envie que tu as eue à son sujet et que personne ne connaît ?|
+4|N|R||La règle du soir|Le premier propose une règle qui rapproche pour la suite de la partie. Le second la valide ou la pousse plus loin.|
+4|N|F||Le secret|Tu oses confier à {partenaire} une envie que tu as eue à son sujet et que personne ne connaît ?|
 4|N|C||Le baiser|Si un baiser devait arriver entre vous, tu le voudrais…|Ce soir;Bientôt, mais pas ici;Seulement si l'autre ose d'abord;Je ne sais pas, et ça m'excite
 4|N|F||La main sur le cœur|Tu oses dire à {partenaire} ce que tu ressens vraiment pour {lui}, en une phrase, sans plaisanter ?|
 4|N|V||La limite qui bouge|Ce jeu a-t-il déjà changé ta façon de voir {partenaire} ? Comment ?|
-4|N|F||La promesse|Tu acceptes de promettre à {partenaire} un défi en vrai, la prochaine fois que vous vous voyez ?|
+4|N|F||La promesse|Tu oses promettre à {partenaire} un défi en vrai, la prochaine fois que vous vous voyez ?|
 4|N|D||Qui ose le plus|Qui de vous deux ose le plus depuis le début ? Devine la réponse de {partenaire}.|
 4|N|F||Le dernier mot|Tu oses finir cette phrase pour {partenaire} : « Si on était seul·e·s maintenant, je… » ?|

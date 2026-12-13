@@ -26,7 +26,7 @@ export const PALIERS: Record<number, { name: string; hint: string }> = {
   2: { name: "Séduction", hint: "Attirance, baisers, tension." },
   3: { name: "Fantasmes", hint: "Envies et scénarios, 18+." },
   4: { name: "Défis", hint: "Vocaux, ordres, aveux à relever." },
-  5: { name: "Extrême", hint: "Sans filtre. Seulement si vous le voulez tous les deux." }
+  5: { name: "Extrême", hint: "Sans filtre, sans détour, sans retenue." }
 };
 
 export const isV2Card = (id: string | null | undefined): boolean => Boolean(id && byId.has(id));

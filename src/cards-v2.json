@@ -146,7 +146,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Trente secondes",
-    "prompt": "Tu acceptes de fixer {partenaire} dans les yeux pendant trente secondes sans rire ? Le premier qui craque dit un secret.",
+    "prompt": "Tu oses fixer {partenaire} dans les yeux pendant trente secondes sans rire ? Le premier qui craque dit un secret.",
     "level": 1,
     "intensity": 1,
     "relu": false
@@ -284,7 +284,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le rêve",
-    "prompt": "As-tu déjà rêvé de {partenaire} ? Raconte, même si c'était flou.",
+    "prompt": "As-tu déjà rêvé de {partenaire} ? Raconte ce rêve en détail.",
     "level": 1,
     "intensity": 1,
     "relu": false
@@ -464,7 +464,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le câlin chrono",
-    "prompt": "Tu acceptes de serrer {partenaire} contre toi pendant une minute entière, sans parler, la prochaine fois que vous serez ensemble ?",
+    "prompt": "Tu oses serrer {partenaire} contre toi pendant une minute entière, sans parler, la prochaine fois que vous serez ensemble ?",
     "level": 1,
     "intensity": 1,
     "relu": false
@@ -762,7 +762,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "La main",
-    "prompt": "Tu acceptes de décrire à {partenaire} ce que tu ferais si sa main frôlait la tienne par accident ?",
+    "prompt": "Tu oses décrire à {partenaire} ce que tu ferais si sa main frôlait la tienne par accident ?",
     "level": 1,
     "intensity": 1,
     "relu": false
@@ -866,7 +866,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le défi du regard",
-    "prompt": "Tu oses dire « tu me plais » à {partenaire}, même pour rire, et voir sa réaction ?",
+    "prompt": "Tu oses dire « tu me plais » à {partenaire}, les yeux dans les yeux, et attendre sa réaction ?",
     "level": 1,
     "intensity": 1,
     "relu": false
@@ -1032,7 +1032,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le slow imaginaire",
-    "prompt": "Tu acceptes de décrire comment tu danserais un slow avec {partenaire} : où seraient tes mains, à quelle distance serait ton visage ?",
+    "prompt": "Tu oses décrire comment tu danserais un slow avec {partenaire} : où seraient tes mains, à quelle distance serait ton visage ?",
     "level": 2,
     "intensity": 2,
     "relu": false
@@ -1184,7 +1184,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le jeu des mains",
-    "prompt": "Le premier dit où il poserait ses mains sur l'autre pour un câlin. Le second dit s'il les laisserait là.",
+    "prompt": "Le premier dit où il poserait ses mains sur l'autre pour un câlin. Le second dit où il les guiderait ensuite.",
     "level": 2,
     "intensity": 2,
     "relu": false
@@ -1364,7 +1364,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le massage promis",
-    "prompt": "Tu acceptes d'offrir à {partenaire} un massage de dix minutes, où {il_elle} choisit l'endroit ?",
+    "prompt": "Tu oses offrir à {partenaire} un massage de dix minutes, où {il_elle} choisit l'endroit ?",
     "level": 2,
     "intensity": 2,
     "relu": false
@@ -1392,7 +1392,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le rendez-vous coquin",
-    "prompt": "Le premier propose un lieu inattendu pour un rendez-vous coquin. Le second dit oui, non, ou « encore mieux ».",
+    "prompt": "Le premier propose un lieu inattendu pour un rendez-vous coquin. Le second en propose un encore plus osé.",
     "level": 2,
     "intensity": 2,
     "relu": false
@@ -1510,7 +1510,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Tu me plais quand",
-    "prompt": "Dans quelle situation {partenaire} te plaît le plus ? Sois honnête, ça reste entre vous.",
+    "prompt": "Dans quelle situation {partenaire} te plaît le plus ? Décris la scène exacte.",
     "level": 2,
     "intensity": 2,
     "relu": false
@@ -1648,7 +1648,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le fantasme léger",
-    "prompt": "As-tu déjà eu une pensée un peu trop chaude à propos de {partenaire} ? Raconte ce que tu peux.",
+    "prompt": "As-tu déjà eu une pensée un peu trop chaude à propos de {partenaire} ? Raconte-la en entier.",
     "level": 2,
     "intensity": 2,
     "relu": false
@@ -1752,7 +1752,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le message de minuit",
-    "prompt": "Tu acceptes d'envoyer à {partenaire}, ce soir à minuit, un message qui commence par « Je n'arrête pas de penser à… » ?",
+    "prompt": "Tu oses envoyer à {partenaire}, ce soir à minuit, un message qui commence par « Je n'arrête pas de penser à… » ?",
     "level": 2,
     "intensity": 2,
     "relu": false
@@ -1808,7 +1808,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le fantasme avoué",
-    "prompt": "Quel fantasme tu n'as jamais dit à voix haute ? Dis-le à {partenaire}, même à moitié.",
+    "prompt": "Quel fantasme tu n'as jamais dit à voix haute ? Dis-le à {partenaire}, maintenant.",
     "level": 3,
     "intensity": 3,
     "relu": false
@@ -1966,7 +1966,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le lieu interdit",
-    "prompt": "Quel lieu interdit te fait fantasmer, même si tu n'oserais jamais ?",
+    "prompt": "Quel lieu interdit te fait fantasmer ? Dis ce que tu y ferais avec {partenaire}.",
     "level": 3,
     "intensity": 3,
     "relu": false
@@ -2008,7 +2008,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le portrait sensuel",
-    "prompt": "Tu acceptes de décrire {partenaire} comme le personnage principal de ton fantasme, en trois phrases ?",
+    "prompt": "Tu oses décrire {partenaire} comme le personnage principal de ton fantasme, en trois phrases ?",
     "level": 3,
     "intensity": 3,
     "relu": false
@@ -2312,7 +2312,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le programme",
-    "prompt": "Tu acceptes d'écrire à {partenaire} le programme de votre prochaine soirée intime, heure par heure ?",
+    "prompt": "Tu oses écrire à {partenaire} le programme de votre prochaine soirée intime, heure par heure ?",
     "level": 3,
     "intensity": 3,
     "relu": false
@@ -2374,7 +2374,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "L'audace",
-    "prompt": "Le premier dit quelque chose qu'il aimerait que l'autre ose plus. Le second dit jusqu'où il est prêt.",
+    "prompt": "Le premier dit quelque chose qu'il aimerait que l'autre ose plus. Le second dit quand il le fera.",
     "level": 3,
     "intensity": 3,
     "relu": false
@@ -2416,7 +2416,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le fantasme interdit",
-    "prompt": "As-tu déjà fantasmé sur {partenaire} ? Raconte ce que tu peux sans rougir… ou en rougissant.",
+    "prompt": "As-tu déjà fantasmé sur {partenaire} ? Raconte tout, sans rien enlever.",
     "level": 3,
     "intensity": 3,
     "relu": false
@@ -2464,7 +2464,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le scénario impossible",
-    "prompt": "Le premier imagine une situation où vous finiriez par vous embrasser. Le second dit si ça marcherait.",
+    "prompt": "Le premier imagine une situation où vous finiriez par vous embrasser. Le second raconte la suite.",
     "level": 3,
     "intensity": 3,
     "relu": false
@@ -2602,7 +2602,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "La description",
-    "prompt": "Tu acceptes de décrire à {partenaire}, en deux phrases, le baiser qui pourrait tout faire basculer entre vous ?",
+    "prompt": "Tu oses décrire à {partenaire}, en deux phrases, le baiser qui pourrait tout faire basculer entre vous ?",
     "level": 3,
     "intensity": 3,
     "relu": false
@@ -2678,7 +2678,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "La limite",
-    "prompt": "Le premier dit jusqu'où il serait prêt à aller ce soir dans ce jeu. Le second dit la sienne.",
+    "prompt": "Le premier dit jusqu'où il irait ce soir avec l'autre. Le second dit s'il irait encore plus loin.",
     "level": 3,
     "intensity": 3,
     "relu": false
@@ -2734,7 +2734,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le strip-tease en mots",
-    "prompt": "Tu acceptes de décrire à {partenaire}, vêtement par vêtement, comment tu te déshabillerais pour {lui} ?",
+    "prompt": "Tu oses décrire à {partenaire}, vêtement par vêtement, comment tu te déshabillerais pour {lui} ?",
     "level": 4,
     "intensity": 4,
     "relu": false
@@ -2768,7 +2768,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "L'ordre",
-    "prompt": "Tu acceptes que {partenaire} te donne un ordre, un seul, que tu exécutes avant la prochaine carte ?",
+    "prompt": "Tu oses laisser {partenaire} te donner un ordre, un seul, à exécuter avant la prochaine carte ?",
     "level": 4,
     "intensity": 4,
     "relu": false
@@ -2782,7 +2782,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "La surenchère",
-    "prompt": "Le premier lance un défi à l'autre. Le second l'accepte seulement s'il peut en lancer un plus chaud en retour.",
+    "prompt": "Le premier lance un défi à l'autre. Le second le relève, puis en lance un plus chaud en retour.",
     "level": 4,
     "intensity": 4,
     "relu": false
@@ -2824,7 +2824,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "La main qui guide",
-    "prompt": "Tu acceptes de décrire à {partenaire} exactement où tu guiderais sa main si elle était sur toi, maintenant ?",
+    "prompt": "Tu oses décrire à {partenaire} exactement où tu guiderais sa main si elle était sur toi, maintenant ?",
     "level": 4,
     "intensity": 4,
     "relu": false
@@ -2872,7 +2872,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le défi que tu n'oserais pas",
-    "prompt": "Quel défi tu rêverais de lancer à {partenaire} sans jamais oser ? Lance-le maintenant, {il_elle} peut dire non.",
+    "prompt": "Quel défi tu rêverais de lancer à {partenaire} sans jamais oser ? Lance-le maintenant.",
     "level": 4,
     "intensity": 4,
     "relu": false
@@ -2886,7 +2886,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "La description lente",
-    "prompt": "Tu acceptes de décrire à {partenaire}, très lentement, le premier baiser que tu {lui} donnerais dans le cou ?",
+    "prompt": "Tu oses décrire à {partenaire}, très lentement, le premier baiser que tu {lui} donnerais dans le cou ?",
     "level": 4,
     "intensity": 4,
     "relu": false
@@ -2900,7 +2900,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le contrat",
-    "prompt": "Le premier propose une règle osée pour la suite de la partie. Le second accepte, refuse ou la modifie.",
+    "prompt": "Le premier propose une règle osée pour la suite de la partie. Le second la valide ou la rend encore plus osée.",
     "level": 4,
     "intensity": 4,
     "relu": false
@@ -2948,7 +2948,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "L'aveu chronométré",
-    "prompt": "Tu acceptes de répondre en cinq secondes : qu'est-ce que tu ferais à {partenaire} si vous étiez seul·e·s dans le noir ?",
+    "prompt": "Tu oses répondre en cinq secondes : qu'est-ce que tu ferais à {partenaire} si vous étiez seul·e·s dans le noir ?",
     "level": 4,
     "intensity": 4,
     "relu": false
@@ -3018,7 +3018,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le programme imposé",
-    "prompt": "Tu acceptes que {partenaire} décide seul·e du programme de votre prochaine nuit, sans discussion ?",
+    "prompt": "Tu oses laisser {partenaire} décider {@seul|seule|seul·e} du programme de votre prochaine nuit, sans discussion ?",
     "level": 4,
     "intensity": 4,
     "relu": false
@@ -3066,7 +3066,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "L'ordre pour la prochaine fois",
-    "prompt": "Tu acceptes d'obéir à un ordre de {partenaire} la prochaine fois que vous serez seul·e·s, pendant dix minutes ?",
+    "prompt": "Tu oses obéir à un ordre de {partenaire} la prochaine fois que vous serez seul·e·s, pendant dix minutes ?",
     "level": 4,
     "intensity": 4,
     "relu": false
@@ -3094,7 +3094,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "La lingerie",
-    "prompt": "Tu acceptes de porter pour {partenaire}, la prochaine fois, la tenue qu'{il_elle} va choisir maintenant ?",
+    "prompt": "Tu oses porter pour {partenaire}, la prochaine fois, la tenue qu'{il_elle} va choisir maintenant ?",
     "level": 4,
     "intensity": 4,
     "relu": false
@@ -3156,7 +3156,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le mot de passe",
-    "prompt": "Tu acceptes qu'à partir de ce soir, un mot choisi par {partenaire} veuille dire « j'ai envie de toi, maintenant » ?",
+    "prompt": "Tu oses laisser {partenaire} choisir un mot qui voudra dire, à partir de ce soir, « j'ai envie de toi, maintenant » ?",
     "level": 4,
     "intensity": 4,
     "relu": false
@@ -3198,7 +3198,7 @@
     "format": "a_deux",
     "passe_commun": true,
     "title": "Ce qu'{il_elle} adore",
-    "prompt": "Tu acceptes de dire à {partenaire} précisément ce que tu sais qu'{il_elle} adore dans vos moments intimes ?",
+    "prompt": "Tu oses dire à {partenaire} précisément ce que tu sais qu'{il_elle} adore dans vos moments intimes ?",
     "level": 4,
     "intensity": 4,
     "relu": false
@@ -3226,7 +3226,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "La tenue au réveil",
-    "prompt": "Tu acceptes de dormir, la prochaine fois, dans la tenue que {partenaire} choisira, ou sans ?",
+    "prompt": "Tu oses dormir, la prochaine fois, dans la tenue que {partenaire} choisira, ou sans ?",
     "level": 4,
     "intensity": 4,
     "relu": false
@@ -3288,7 +3288,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le rendez-vous secret",
-    "prompt": "Tu acceptes d'organiser un rendez-vous secret à {partenaire}, dont {il_elle} ne connaîtra que l'heure ?",
+    "prompt": "Tu oses organiser un rendez-vous secret à {partenaire}, dont {il_elle} ne connaîtra que l'heure ?",
     "level": 4,
     "intensity": 4,
     "relu": false
@@ -3330,7 +3330,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "L'aveu sans retour",
-    "prompt": "Tu acceptes d'avouer à {partenaire} si tu as déjà eu envie de l'embrasser, oui ou non, et quand ?",
+    "prompt": "Tu oses avouer à {partenaire} si tu as déjà eu envie de l'embrasser, oui ou non, et quand ?",
     "level": 4,
     "intensity": 4,
     "relu": false
@@ -3392,7 +3392,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "La description",
-    "prompt": "Tu acceptes de décrire à {partenaire} comment tu {le_la} séduirais si tu n'avais plus rien à perdre ?",
+    "prompt": "Tu oses décrire à {partenaire} comment tu {le_la} séduirais si tu n'avais plus rien à perdre ?",
     "level": 4,
     "intensity": 4,
     "relu": false
@@ -3454,7 +3454,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le rendez-vous",
-    "prompt": "Tu acceptes de proposer à {partenaire} un vrai rendez-vous, avec une date, maintenant ?",
+    "prompt": "Tu oses proposer à {partenaire} un vrai rendez-vous, avec une date, maintenant ?",
     "level": 4,
     "intensity": 4,
     "relu": false
@@ -3468,7 +3468,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le défi refusé",
-    "prompt": "Quel défi {partenaire} refuserait avec toi ? Devine, puis dis celui que toi tu refuserais avec {lui}.",
+    "prompt": "Quel défi {partenaire} n'oserait jamais avec toi ? Devine, puis lance ce défi à {partenaire}.",
     "level": 4,
     "intensity": 4,
     "relu": false
@@ -3496,7 +3496,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "La règle du soir",
-    "prompt": "Le premier propose une règle qui rapproche pour la suite de la partie. Le second dit oui ou non.",
+    "prompt": "Le premier propose une règle qui rapproche pour la suite de la partie. Le second la valide ou la pousse plus loin.",
     "level": 4,
     "intensity": 4,
     "relu": false
@@ -3510,7 +3510,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le secret",
-    "prompt": "Tu acceptes de confier à {partenaire} une envie que tu as eue à son sujet et que personne ne connaît ?",
+    "prompt": "Tu oses confier à {partenaire} une envie que tu as eue à son sujet et que personne ne connaît ?",
     "level": 4,
     "intensity": 4,
     "relu": false
@@ -3572,7 +3572,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "La promesse",
-    "prompt": "Tu acceptes de promettre à {partenaire} un défi en vrai, la prochaine fois que vous vous voyez ?",
+    "prompt": "Tu oses promettre à {partenaire} un défi en vrai, la prochaine fois que vous vous voyez ?",
     "level": 4,
     "intensity": 4,
     "relu": false
@@ -3690,7 +3690,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le scénario sans limites",
-    "prompt": "Le premier écrit un fantasme sans aucune limite. Le second dit ce qu'il garde, ce qu'il enlève et ce qu'il ajoute.",
+    "prompt": "Le premier écrit un fantasme sans aucune limite. Le second ajoute ce qui manque pour le rendre encore plus fou.",
     "level": 4,
     "intensity": 5,
     "relu": false
@@ -3724,7 +3724,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "La lettre brûlante",
-    "prompt": "Tu acceptes d'écrire à {partenaire} une lettre de trois phrases qui ne pourrait jamais être lue par quelqu'un d'autre ?",
+    "prompt": "Tu oses écrire à {partenaire} une lettre de trois phrases qui ne pourrait jamais être lue par quelqu'un d'autre ?",
     "level": 4,
     "intensity": 5,
     "relu": false
@@ -3814,7 +3814,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "La limite ultime",
-    "prompt": "Le premier dit sa limite absolue. Le second dit la sienne. Vous ne la franchirez jamais sans vous le redemander.",
+    "prompt": "Le premier dit la limite qu'il rêve de franchir avec l'autre. Le second dit s'il le suit, et jusqu'où.",
     "level": 4,
     "intensity": 5,
     "relu": false
@@ -3828,7 +3828,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le fantasme à trois",
-    "prompt": "Est-ce qu'un fantasme à trois t'a déjà traversé l'esprit ? Tu as le droit de répondre « jamais ».",
+    "prompt": "Est-ce qu'un fantasme à trois t'a déjà traversé l'esprit ? Raconte la scène.",
     "level": 4,
     "intensity": 5,
     "relu": false
@@ -3842,7 +3842,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "L'ordre ultime",
-    "prompt": "Tu acceptes que {partenaire} te dicte la prochaine phrase que tu {lui} écriras, mot pour mot ?",
+    "prompt": "Tu oses laisser {partenaire} te dicter la prochaine phrase que tu {lui} écriras, mot pour mot ?",
     "level": 4,
     "intensity": 5,
     "relu": false
@@ -3932,7 +3932,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "La nuit imposée",
-    "prompt": "Tu acceptes que {partenaire} choisisse un fantasme dans ta liste, que vous vivrez ensemble, au moment qu'{il_elle} choisit ?",
+    "prompt": "Tu oses laisser {partenaire} choisir un fantasme dans ta liste, que vous vivrez ensemble, au moment qu'{il_elle} choisira ?",
     "level": 4,
     "intensity": 5,
     "relu": false
@@ -4056,7 +4056,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le rôle total",
-    "prompt": "Tu acceptes de jouer, une nuit entière, le rôle que {partenaire} va choisir pour toi ?",
+    "prompt": "Tu oses jouer, une nuit entière, le rôle que {partenaire} va choisir pour toi ?",
     "level": 4,
     "intensity": 5,
     "relu": false
@@ -4098,7 +4098,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "La liste secrète",
-    "prompt": "Tu acceptes d'écrire à {partenaire} trois envies que vous n'avez jamais réalisées, classées de la plus douce à la plus folle ?",
+    "prompt": "Tu oses écrire à {partenaire} trois envies que vous n'avez jamais réalisées, classées de la plus douce à la plus folle ?",
     "level": 4,
     "intensity": 5,
     "relu": false
@@ -4112,7 +4112,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "La surprise totale",
-    "prompt": "Le premier décrit la surprise la plus osée qu'il pourrait faire à l'autre. Le second dit s'il la veut vraiment.",
+    "prompt": "Le premier décrit la surprise la plus osée qu'il pourrait faire à l'autre. Le second dit quand il la veut.",
     "level": 4,
     "intensity": 5,
     "relu": false
@@ -4292,7 +4292,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "La lettre à ne pas montrer",
-    "prompt": "Tu acceptes d'écrire à {partenaire} ce que tu voudrais qu'il se passe entre vous, et de ne jamais le montrer à personne ?",
+    "prompt": "Tu oses écrire à {partenaire} ce que tu voudrais qu'il se passe entre vous, et de ne jamais le montrer à personne ?",
     "level": 4,
     "intensity": 5,
     "relu": false
@@ -4368,7 +4368,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "La limite que tu franchirais",
-    "prompt": "Quelle limite serais-tu {prêt|prête|prêt·e} à franchir avec {partenaire}, et laquelle jamais ?",
+    "prompt": "Quelle limite serais-tu {prêt|prête|prêt·e} à franchir avec {partenaire} ce soir ?",
     "level": 4,
     "intensity": 5,
     "relu": false
@@ -4402,7 +4402,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "La tentation finale",
-    "prompt": "Le premier dit ce qu'il aimerait qu'il se passe après ce jeu. Le second répond honnêtement, même si c'est non.",
+    "prompt": "Le premier dit ce qu'il aimerait qu'il se passe après ce jeu. Le second dit ce qu'il y ajouterait.",
     "level": 4,
     "intensity": 5,
     "relu": false
@@ -4416,7 +4416,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le fantasme interdit",
-    "prompt": "Quel fantasme avec {partenaire} te semble trop interdit pour être dit ? Dis-le quand même, à moitié.",
+    "prompt": "Quel fantasme avec {partenaire} te semble trop interdit pour être dit ? Dis-le quand même, en entier.",
     "level": 4,
     "intensity": 5,
     "relu": false
@@ -4492,7 +4492,7 @@
     "format": "a_deux",
     "passe_commun": false,
     "title": "Le mot de la fin",
-    "prompt": "Tu acceptes de finir cette phrase pour {partenaire} : « Ce que j'ai envie de te faire, c'est… » ?",
+    "prompt": "Tu oses finir cette phrase pour {partenaire} : « Ce que j'ai envie de te faire, c'est… » ?",
     "level": 4,
     "intensity": 5,
     "relu": false

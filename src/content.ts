@@ -15,7 +15,7 @@ export const categoryDescriptions: Record<string, string> = {
   complicite: "Rires, références et fous rires.",
   profondeur: "Confidences et valeurs.",
   seduction: "Regards, tension, attirance.",
-  audacieux: "Défis osés, toujours facultatifs."
+  audacieux: "Défis osés, sans détour."
 };
 
 export const intensityLabels: Record<number, string> = {
